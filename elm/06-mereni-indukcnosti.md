@@ -82,8 +82,6 @@ Porovnáním reálných a imaginárních částí dostaneme (nezávisle na kmito
 
 $$L_x = C_4 \cdot R_2 \cdot R_3, \qquad R_x = R_3 \cdot \frac{C_4}{C_2} - R_1$$
 
-*(Pozn.: V rukopisu na straně 1 je u Owenova můstku drobný přepis $R_4$ místo $C_4$ ve vzorci pro $L_x$; rozměrově i z odvození musí být $L_x = C_4 \cdot R_2 \cdot R_3$, protože $\text{F}\cdot\Omega^2 = \text{H}$.)*
-
 ### b) Maxwellův-Wienův můstek
 
 Nejpoužívanější můstek pro cívky se **středním činitelem jakosti** ($1 < Q < 10$).
@@ -119,7 +117,7 @@ $$Q = \frac{\omega L_x}{R_x} = \omega \cdot C_4 \cdot R_4$$
 
 *Omezení:* pro cívky s velkým $Q > 10$ vychází příliš velký odpor $R_4$ – tehdy se používá **Hayův můstek**.
 
-### c) Hayův můstek *(doplnění pro cívky s vysokým $Q > 10$)*
+### c) Hayův můstek (pro cívky s vysokým $Q > 10$)
 
 Je obdobou Maxwellova-Wienova můstku, ale rezistor $R_4$ a kondenzátor $C_4$ ve 4. větvi jsou zapojeny **sériově** (nikoli paralelně). Podmínka rovnováhy pak závisí na kmitočtu:
 
@@ -131,11 +129,25 @@ Pro $Q > 10$ je $\frac{1}{Q^2} < 0{,}01$, takže výraz pro $L_x$ přechází na
 
 Slouží k měření vzájemné indukčnosti $M_x$ dvou magneticky vázaných cívek (např. transformátoru). Jedna cívka (s indukčností $L_1$) je zapojena v **napájecím přívodu** před můstkem (protéká jí celkový proud $I = I_1 + I_2$), druhá cívka ($L_2, R_1$) tvoří 1. větev můstku s opačným smyslem magnetické vazby; zbývající větve jsou odporové ($R_2, R_3, R_4$).
 
+```text
+               L_1 (v napájecím přívodu)
+              +---^^^^•----+
+              |    M_x     |
+              |           / \
+              |  •L_2,R_1    R_2 (↑)
+              |         /     \
+              |       (A)-(NI)-(B)
+              |         \     /
+              |     R_3 (↑)  R_4 (↑)
+              |           \ /
+              +----( ~ )---+
+```
+
 - Z podmínek rovnováhy nulového indikátoru ($I_1 R_2 = I_2 R_4$ a $I_1(R_1 + j\omega L_2) - j\omega M_x (I_1 + I_2) = I_2 R_3$) vyplývá:
 
 $$M_x = L_2 \cdot \frac{R_4}{R_2 + R_4}, \qquad R_1 = \frac{R_2 \cdot R_3}{R_4}$$
 
-*(Pozn.: V rukopisu jsou indexy cívek označeny $L_1$ ve vzorci a $L_2, R_1$ v nákresu – důležité je, že ve vzorci pro $M_x$ figuruje známá vlastní indukčnost cívky zařazené v 1. větvi můstku, přičemž musí platit $M_x < L_2$.)*
+*(Pozn.: Ve vzorci pro $M_x$ figuruje známá vlastní indukčnost $L_2$ cívky zařazené v 1. větvi můstku, přičemž musí platit $M_x < L_2$.)*
 
 ---
 
@@ -183,16 +195,8 @@ $$L_x = \frac{1}{\omega^2} \left(\frac{1}{C_{N2}} - \frac{1}{C_{N1}}\right) = \f
 
 ---
 
-## 4. Specifika měření cívek s feromagnetickým jádrem a moderní metody *(doplnění)*
+## 4. Specifika měření cívek s feromagnetickým jádrem a moderní metody
 
 - **Nelinearita feromagnetického jádra:** permeabilita $\mu_r$ závisí na velikosti magnetického pole $H$ (tedy na střídavém proudu i na **stejnosměrné předmagnetizaci** $I_{\text{ss}}$). Indukčnost tlumivek a transformátorů se proto musí měřit za definovaného střídavého i stejnosměrného proudu.
 - **Vlastní kapacita cívky $C_0$:** u vf cívek s mnoha závity se $C_0$ projevuje poklesem zdánlivé indukčnosti (či dokonce vlastní rezonancí). Určuje se měřením rezonance na dvou různých kmitočtech (např. $f_1$ a $f_2 = 2 f_1$).
 - **Digitální LCR metry a Q-metry:** umožňují rychlé přímé měření $L_x$, sériového/paralelního odporu $R_s/R_p$ i činitele jakosti $Q$ na volitelném testovacím kmitočtu.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/06-sken-01.jpg)
-
-![Původní poznámky – strana 2](obrazky/06-sken-02.jpg)

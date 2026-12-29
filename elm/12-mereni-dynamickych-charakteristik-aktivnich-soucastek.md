@@ -45,7 +45,7 @@ i_2 &= h_{21} \cdot i_1 + h_{22} \cdot u_2
 $$
 
 > [!NOTE]
-> V ručně psaných poznámkách na skenu je ve druhé rovnici drobný překlep ($h_{12} \cdot U_2$); správný člen je samozřejmě $h_{22} \cdot u_2$. V zapojení se společným emitorem se k indexům přidává písmeno $e$ ($h_{11e}, h_{12e}, h_{21e}, h_{22e}$).
+> V zapojení se společným emitorem se k indexům $h$-parametrů přidává písmeno $e$ ($h_{11e}, h_{12e}, h_{21e}, h_{22e}$). Obdobně se pro společnou bázi používá index $b$ a pro společný kolektor index $c$.
 
 ### Význam a definice jednotlivých $h$-parametrů
 
@@ -66,9 +66,9 @@ Protože kombinují veličiny s různými rozměry – jeden parametr je impedan
 
 ## 3. Měření parametru $h_{21e}$ (a ostatních $h$-parametrů)
 
-### Přírůstkové (statické/kvazistatické) měření $h_{21e}$ ze skenu
+### Přírůstkové (statické/kvazistatické) měření $h_{21e}$
 
-Pro rychlé zjištění proudového zesilovacího činitele $h_{21e}$ v okolí pracovního bodu lze použít základní zapojení ze skenu:
+Pro rychlé zjištění proudového zesilovacího činitele $h_{21e}$ v okolí pracovního bodu lze použít základní měřicí zapojení:
 
 ```text
            R_B (proměnný)    I_B            I_C
@@ -116,7 +116,7 @@ i_2 &= y_{21} \cdot u_1 + y_{22} \cdot u_2
 $$
 
 > [!NOTE]
-> V ručně psaných poznámkách na skenu je ve druhé rovnici drobný překlep v označení levé strany ($Y_2$ místo $I_2$). Všechny $y$-parametry jsou při VF obecně **komplexní veličiny**: $y_{ij} = g_{ij} + j b_{ij}$ (reálná vodivostní složka $g$ a imaginární susceptanční složka $b$).
+> Všechny $y$-parametry jsou při VF obecně **komplexní veličiny**: $y_{ij} = g_{ij} + j b_{ij}$ (reálná vodivostní složka $g$ a imaginární susceptanční složka $b$).
 
 ### Přehled $y$-parametrů
 
@@ -132,7 +132,7 @@ $$
 
 ---
 
-## 5. Doplnění: Kmitočtové, spínací a FET dynamické parametry
+## 5. Kmitočtové, spínací a FET dynamické parametry
 
 ### Kmitočtové parametry tranzistoru
 
@@ -161,9 +161,3 @@ Při použití tranzistoru jako spínače se osciloskopem měří dynamické ča
 - **$t_f$ (doba doběhu, *fall time*):** čas poklesu $I_C$ z $90\,\%$ na $10\,\%$.
 
 Celková doba zapnutí je $t_{\text{on}} = t_d + t_r$ a celková doba vypnutí $t_{\text{off}} = t_s + t_f$.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Měření dynamických charakteristik aktivních součástek](obrazky/12-sken-01.jpg)

@@ -119,7 +119,20 @@ Kde:
 - $n_y$ je počet průsečíků (nebo bodů dotyku) s **vodorovnou** přímkou (tj. kolikrát signál za periodu dosáhne maxima ve směru osy $x$, tedy kolik vln se vejde v ose $x$),
 - $n_x$ je počet průsečíků (nebo bodů dotyku) se **svislou** přímkou.
 
-*Příklad z poznámek:* Křivka má 3 vlny ve vodorovném směru (protíná svislou osu/přímku $n_y = 2\times$, vodorovnou osu $n_x = 6\times$, tj. 3 vrcholy nahoře a 3 dole):
+*Příklad:* Křivka má 3 vlny ve vodorovném směru (protíná svislou osu/přímku $n_y = 2\times$, vodorovnou osu $n_x = 6\times$, tj. 3 vrcholy nahoře a 3 dole):
+
+```text
+  Lissajousova křivka (f_x : f_y = 1 : 3):       Modulovaná kruhová stopa (n = 3):
+
+                 y ^                                          y ^
+           .--.   .|.   .--.                                 .===.
+          /    \ / | \ /    \                               /  |  \
+       --+------+--+--+------+--> x                              |
+          \    / \ | / \    /                            ---'----+----'---> x
+           '--'   '|'   '--'                                \  |  /
+                   |                                         '==='
+       f_x : f_y = n_y : n_x = 2 : 6 = 1 : 3               f_M = f_N / 3
+```
 
 $$f_x : f_y = n_y : n_x = 2 : 6 = 1 : 3$$
 
@@ -132,7 +145,7 @@ Pro větší poměry kmitočtů (až $1:50$) se používá **kruhová časová z
 - Signál nižší frekvence se pomocí fázovacího RC článku ($R = X_C$, posuv $90^\circ$) přivede na vstupy X a Y osciloskopu → na stínítku vznikne **kružnice**.
 - Signál vyšší frekvence se přivede na **vstup jasové modulace Z** (Wehneltův válec) → kružnice se rozpadne na $n$ viditelných oblouků (teček/čárek) oddělených zatemněnými mezerami.
 
-Pokud tvoří kružnici měřený signál $f_M$ (nižší) a vstup Z je modulován normálem $f_N$ (vyšší), platí při $n$ stojících segmentech (v příkladu z poznámek $n = 3$):
+Pokud tvoří kružnici měřený signál $f_M$ (nižší) a vstup Z je modulován normálem $f_N$ (vyšší), platí při $n$ stojících segmentech (např. pro $n = 3$):
 
 $$f_M = \frac{f_N}{n} = \frac{f_N}{3}$$
 
@@ -140,7 +153,7 @@ $$f_M = \frac{f_N}{n} = \frac{f_N}{3}$$
 
 ---
 
-## Další metody měření frekvence (doplnění učiva ELM)
+## Další metody měření frekvence
 
 ### Analogové kmitočtoměry
 
@@ -188,9 +201,3 @@ Rozlišujeme tři režimy:
 Pro velmi vysoké kmitočty a mikrovlny ($f > 100\,\text{MHz}$) se používá **Lecherovo (dvouvodičové) vedení** nebo koaxiální/vlnovodné **měřicí vedení se štěrbinou a posuvnou sondou**. Na vedení zakončeném zkratem nebo naprázdno vzniká **stojaté vlnění**. Posuvnou sondou vyhledáme dva sousední ostré uzly (minima) napětí, jejichž vzdálenost $l$ odpovídá polovině vlnové délky:
 
 $$l = \frac{\lambda}{2} \implies \lambda = 2l \implies f = \frac{c}{2l}$$
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/21-sken-01.jpg)

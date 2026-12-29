@@ -1,5 +1,7 @@
 # 3. Pasivní elektrické součástky
 
+> **Téma:** Konstrukce, parametry, vlastnosti, dělení a použití základních pasivních součástek – rezistorů, kondenzátorů a cívek (induktorů).
+
 > Rezistor, kondenzátor, cívka – konstrukce, druhy, základní vzorce, značení (řady E, barevný kód) a použití.
 
 **Pasivní elektrické součástky** jsou prvky, které nemohou samy o sobě zesilovat výkon signálu (nemají vlastní zdroj energie; dodanou energii pouze spotřebovávají, nebo ji dočasně akumulují v elektrickém či magnetickém poli). Základními pasivními součástkami jsou **rezistor**, **kondenzátor** a **cívka**.

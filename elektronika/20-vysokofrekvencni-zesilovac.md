@@ -1,5 +1,7 @@
 # 20. Vysokofrekvenční zesilovač
 
+> **Téma:** Selektivní (laděné) vysokofrekvenční zesilovače, neutralizace a kaskodové zapojení pro zajištění stability, širokopásmové (video) zesilovače, kmitočtové korekce a šumové vlastnosti VF zesilovačů.
+
 **Vysokofrekvenční (VF) zesilovače** jsou určeny pro zesilování signálů vyšších kmitočtů (obvykle nad $100\text{ kHz}$ až do řádu GHz). Jejich vstupní i výstupní obvody bývají tvořeny rezonančními obvody nebo jejich soustavami.
 
 ### Základní rozdělení VF zesilovačů

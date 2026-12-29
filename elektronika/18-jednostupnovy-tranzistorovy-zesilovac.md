@@ -1,5 +1,7 @@
 # 18. Jednostupňový tranzistorový zesilovač
 
+> **Téma:** Základní zapojení jednostupňového tranzistorového zesilovače (SE, SC, SB), jejich srovnání, nastavení a tepelná stabilizace pracovního bodu, zatěžovací přímka a pracovní třídy (A, B, AB, C).
+
 **Jednostupňový tranzistorový zesilovač** obsahuje jeden aktivní zesilovací prvek – bipolární tranzistor (NPN nebo PNP) a pasivní součástky zajišťující napájení, nastavení pracovního bodu a přivedení i odebrání střídavého signálu.
 
 Protože má tranzistor tři elektrody (**bázi B**, **emitor E** a **kolektor C**), zatímco zesilovací čtyřpól má dva páry svorek (vstupní $1$–$1'$ a výstupní $2$–$2'$), musí být vždy jedna elektroda **společná pro vstupní i výstupní obvod** (z hlediska střídavého signálu). Podle toho rozlišujeme tři základní zapojení tranzistorového zesilovače: **SE**, **SC** a **SB**.

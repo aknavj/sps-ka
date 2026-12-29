@@ -1,5 +1,7 @@
 # 12. Harmonická analýza
 
+> **Téma:** Základní hodnoty periodických signálů, Fourierova věta a řada, kmitočtová spektra nesinusových průběhů, metody harmonické analýzy a činitel harmonického zkreslení (THD).
+
 **Harmonická analýza** je teoretická i praktická metoda rozkladu periodických nesinusových signálů na součet jednoduchých harmonických (sinusových a kosinusových) složek a případně stejnosměrné složky.
 
 Při řešení elektrických obvodů s časově proměnnými veličinami složitého tvaru lze analýzu výrazně zjednodušit tím, že původní signál nahradíme součtem jednoduchých průběhů, se kterými umíme snadno počítat (díky principu superpozice u lineárních obvodů). Vhodnými základními průběhy jsou:

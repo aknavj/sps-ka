@@ -1,5 +1,7 @@
 # 33. Integrovaný měřicí systém GPIB
 
+> **Téma:** Integrovaný měřicí systém IMS-2 / GPIB (HP-IB, IEEE-488, IEC 625) – topologie, 16 signálových linek, třívodičový asynchronní handshake, role zařízení a programování příkazy SCPI.
+
 ## 1. Princip, standardy a základní parametry
 
 **GPIB** (*General Purpose Interface Bus*) je mezinárodně normalizovaná **číslicová paralelní měřicí sběrnice** určená k propojování programovatelných laboratorních měřicích přístrojů (multimetrů, osciloskopů, generátorů signálů, spektrálních analyzátorů, zdrojů) a řídicího počítače do jednoho automatizovaného měřicího systému.

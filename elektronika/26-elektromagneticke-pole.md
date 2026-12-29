@@ -1,5 +1,7 @@
 # 26. Elektromagnetické pole
 
+> **Téma:** Vznik a vlastnosti elektromagnetické vlny, kmitočtová pásma a šíření rádiových vln (přízemní, prostorová, přímá), půlvlnný a složený dipól a typy a parametry antén.
+
 ## 1. Vznik a vlastnosti elektromagnetické vlny
 
 **Elektromagnetické pole** vzniká kolem každého vodiče, kterým protéká elektrický proud, a kolem každého elektrického náboje. Zatímco kolem stejnosměrného vodiče vzniká statické (časově neproměnné) pole, kolem vodiče napájeného **vysokofrekvenčním střídavým proudem** (otevřeného oscilačního obvodu – antény) se měnící elektrické a magnetické pole navzájem indukují, odpoutávají se od vodiče a šíří se prostorem jako **elektromagnetická (EM) vlna**.

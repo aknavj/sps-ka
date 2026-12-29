@@ -1,0 +1,44 @@
+;----------------------------------------------------------
+;NASTAVENI KONSTANT
+START:	MOV P0,#0	;VYNULOVANI
+	MOV P1,#0	;   BRAN	
+	MOV P2,#0	; P0,P1,P2
+	MOV R7,#1	;NASTAVENI 1 DO R7
+;----------------------------------------------------------
+;BEH PROGRAMU
+BEH:	MOV  P3,#00001111B	;NASTAVI HODNOTYP PRO STISK TLACITKA
+	MOV  A,P3		;HODNOTY Z P3 PRESUNA DO A
+	MOV  DPTR,#TIME		;NACTE TABULKU S CASY
+	MOVC A,@A+DPTR		;SECTE A POROVNA A a DPTR
+	MOV  R0,A		;PRESUNE HODNOTY Z A DO R0
+	MOV  R3,#20		;NASTAVI KONST. 20 DO R3
+	MOV  DPTR,#TAB		;NACTE TABULKU TAB
+	
+ZVUK:   CLR  A 			;VYCISTI A
+	MOVC A,@A+DPTR		;SECTE HODNOTY A a DOPTR
+	MOV  P0,A		;PRESUNE HODNOTY Z A DO P0
+	CALL CEKEJ		;ZAVOLA PODPROGRAM CEKEJ
+	INC  DPTR		;PROCTE JEDNA DO DATOVE ADRESY
+	DJNZ R3,ZVUK 		;ODECTE LOG1 A VYKONA SKOK NA ZVUK
+	JMP  BEH		;SKOK NA NAVESTI BEH
+;-----------------------------------------------------------	
+CEKEJ:	MOV  TMOD,#11h		;NASTAVI HODNOTU PRO CASOVAT TMOD
+	CALL CAS		;ZAVOLA PODPROGRAM CAS
+	MOV  R7,#1		;NASTVI DO R7 KONST 1
+	SETB TR0		;ZAPNE CASOVAC
+CEKEJ2: JNB  TF0,CEKEJ2		;DOKUD NENI V CASOVACI 0 CEKA NA NAVESTI CEKEJ2
+	CLR  TF0		;VYCISTI TF0
+	CLR  TR0		;VYCISTI TR0
+	RET			;NAVRAT Z PODPROGRAMU
+;-----------------------------------------------------------
+CAS:	MOV TL0,R0		;PRESUNE HODNOTU Z R0 DO CASOVACE TL0
+	MOV TH0,#0FFh		;DO TH0 NASTIVA 255
+	RET			;NAVRAT Z PODPROGRAMU
+;------------------------------------------------------------
+TAB:    DB 7Fh,0A7h,0CAh,0E7h,0F9h,0FFh,0F9h,0E7h,0CAh,0A7h
+	DB 7Fh,69h,34h,18h,18h,06h,0h,06h,18h,34h,69h
+;------------------------------------------------------------	
+TIME:	DB 8Fh,95h,97h,9Ch,0A2h,0A7h,0ACh,0B1h
+	DB 0B6h,0B6h,0B9h,0BDh,0C1h,0C5h,0C8h,0CBh,0CEh
+;------------------------------------------------------------
+ 	END			;KONEC 

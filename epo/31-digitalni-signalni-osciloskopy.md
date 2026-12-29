@@ -1,5 +1,7 @@
 # 31. Digitální signální osciloskopy
 
+> **Téma:** Princip a blokové schéma digitálního paměťového osciloskopu (DSO), klíčové parametry (šířka pásma, vzorkovací frekvence, hloubka paměti), režimy spouštění a vzorkování a srovnání s analogovým osciloskopem.
+
 ## 1. Princip digitálního osciloskopu (DSO)
 
 **Digitální osciloskop** – v odborné praxi nejčastěji označovaný zkratkou **DSO** (*Digital Storage Oscilloscope*, digitální paměťový osciloskop; též digitální signální osciloskop) – slouží ke sledování, měření a záznamu časových průběhů **analogových i digitálních elektrických signálů**. Běžné přístroje mají **1 až 4 vstupní kanály**.

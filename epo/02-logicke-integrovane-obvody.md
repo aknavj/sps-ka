@@ -1,5 +1,7 @@
 # 2. Logické integrované obvody
 
+> **Téma:** Základní parametry logických integrovaných obvodů a princip, zapojení hradel, řady a srovnání hlavních logických rodin – TTL, DTL, ECL a CMOS.
+
 Logické integrované obvody (LIO) představují základní stavební kameny číslicové techniky a počítačů. Podle použité polovodičové technologie se dělí do dvou hlavních skupin:
 
 - **Bipolární logické obvody** – založené na bipolárních tranzistorech (např. RTL, DTL, **TTL**, **ECL**).

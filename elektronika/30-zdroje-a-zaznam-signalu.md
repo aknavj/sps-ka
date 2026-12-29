@@ -1,5 +1,7 @@
 # 30. Zdroje a záznam signálu ve sdělovací technice
 
+> **Téma:** Elektroakustické měniče (typy a charakteristiky mikrofonů, reproduktorů a sluchátek) a principy analogového i digitálního záznamu signálu (magnetický, optický a polovodičový záznam).
+
 ## 1. Elektroakustické měniče – mikrofony
 
 **Mikrofon** je elektroakustický měnič, který přeměňuje akustickou energii (zvukové vlnění / změny akustického tlaku) na elektrický nízkofrekvenční signál.
@@ -56,7 +58,7 @@
 
 ### 2.1 Druhy reproduktorů
 
-- **Elektrodynamický přímo vyzařující reproduktor** *(v některých starších poznámkách zjednodušeně označován jako elektromagnetický)*:
+- **Elektrodynamický přímo vyzařující reproduktor:**
   - Nejběžnější typ reproduktoru. Kónická membrána vyrobená ze speciálně upravené papíroviny (nebo polypropylenu, kevlaru či hliníku) je uprostřed pevně spojena s **kmitací cívkou** umístěnou ve vzduchové mezeře magnetického obvodu (mezi pólovými nástavci a středním trnem permanentního magnetu) a vystředěna pružnou vlnovkou a horním závěsem.
   - Průchodem střídavého proudu cívkou na ni působí elektrodynamická (Lorentzova) síla $F = B \cdot I \cdot l$, cívka s membránou kmitá a rozkmitává okolní vzduch.
 

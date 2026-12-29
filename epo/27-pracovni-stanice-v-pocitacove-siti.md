@@ -1,5 +1,7 @@
 # 27. Pracovní stanice v počítačové síti – vlastnosti, disková/bezdisková stanice, start
 
+> **Téma:** Úloha a vlastnosti pracovní stanice v síti, rozdělení na diskové a bezdiskové stanice (tenký klient), postup startu bezdiskové stanice (Boot ROM, PXE) a přihlášení do sítě.
+
 ## 1. Úloha a vlastnosti pracovní stanice v síti
 
 **Pracovní stanice** (angl. *workstation*, v síťovém pojetí též **klient**) je koncový počítač v počítačové síti, u kterého přímo pracuje uživatel. Zprostředkovává uživatelské rozhraní pro spouštění aplikací, zpracování dat a přístup ke sdíleným síťovým službám (souborovým, tiskovým, databázovým, poštovním či webovým serverům).

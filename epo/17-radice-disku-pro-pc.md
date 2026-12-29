@@ -1,5 +1,7 @@
 # 17. Řadiče disků pro PC
 
+> **Téma:** Způsoby přenosu dat (PIO, DMA, Bus Mastering) a disková rozhraní PC – ST-506 (MFM/RLL), ESDI, IDE/EIDE (PATA), SATA, SCSI/SAS a řadič disketových mechanik (FDD).
+
 **Diskový řadič (kontrolér)** je hardwarový obvod (dříve samostatná rozšiřující karta, dnes většinou integrovaný přímo v jižním můstku čipsetu základní desky nebo přídavný PCIe řadič pro servery), který zprostředkovává komunikaci mezi systémovou sběrnicí počítače a diskovými mechanikami (pevné disky, SSD, optické mechaniky CD/DVD/BD, disketové a páskové mechaniky).
 
 ---

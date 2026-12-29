@@ -1,5 +1,7 @@
 # 26. Počítačová síť Server–Client – LAN, WAN, MAN, Internet, VoIP
 
+> **Téma:** Architektura Klient–Server, rozdělení počítačových sítí podle rozlohy (PAN, LAN, MAN, WAN), architektura a služby internetu (TCP/IP, DNS, HTTP) a internetová telefonie VoIP.
+
 ## 1. Architektura Klient–Server
 
 Architektura **klient–server** (*Server–Client*) je centralizovaný model počítačové sítě, ve kterém jsou role připojených zařízení jasně odděleny:

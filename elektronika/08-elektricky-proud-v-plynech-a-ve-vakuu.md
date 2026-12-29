@@ -1,5 +1,7 @@
 # 8. Elektrický proud v plynech a ve vakuu
 
+> **Téma:** Vedení elektrického proudu ve vakuu, druhy emise elektronů, vakuové elektronky (dioda, trioda, tetroda, pentoda), elektrické výboje v plynech a jejich využití.
+
 > Emise elektronů, vakuové elektronky (dioda, trioda, tetroda, pentoda), nesamostatný a samostatný výboj v plynech.
 
 ## Vedení elektrického proudu ve vakuu

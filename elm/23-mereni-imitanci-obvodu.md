@@ -125,7 +125,7 @@ Velkou výhodou substituční metody je, že se automaticky vyloučí chyby způ
 
 ---
 
-## Další metody měření imitancí (doplnění učiva ELM)
+## Další metody měření imitancí
 
 ### 3. Přímé metody (U–I–P a třívoltmetrová metoda)
 
@@ -149,9 +149,3 @@ Nad $100\,\text{MHz}$ se rozměry součástek blíží vlnové délce a přívod
 - **Měřicího vedení (stojatého vlnění):** Změří se činitel stojatého vlnění ($\text{PSV} = U_{\max}/U_{\min}$) a poloha prvního minima napětí od zátěže; neznámá normovaná impedance se odečte ze **Smithova diagramu**.
 - **Vektorového síťového analyzátoru (VNA):** Měří komplexní činitel odrazu $\underline{\Gamma}$ (parametr $S_{11}$), ze kterého se přímo vypočte impedance:
   $$\underline{Z}_x = Z_0 \cdot \frac{1 + \underline{\Gamma}}{1 - \underline{\Gamma}}$$
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/23-sken-01.jpg)

@@ -76,7 +76,7 @@ Prvky $L$ a $C$ jsou zapojeny **vedle sebe** (paralelně), ztráty obvodu vyjad�
 
 ---
 
-## Šířka pásma a selektivita rezonančního obvodu *(doplnění)*
+## Šířka pásma a selektivita rezonančního obvodu
 
 Ostrost rezonanční křivky určuje **šířka pásma $B$** (též $\Delta f$), definovaná jako rozdíl horního a dolního mezního kmitočtu $f_2$ a $f_1$, při nichž amplituda proudu (u sériového obvodu) resp. napětí (u paralelního obvodu) klesne na $\dfrac{1}{\sqrt{2}} \approx 0{,}707$ své maximální hodnoty (pokles o **$-3\,\text{dB}$**, tj. poloviční výkon):
 
@@ -90,7 +90,7 @@ $$B = f_2 - f_1 = \frac{f_r}{Q}$$
 
 ### 1. Měření bod po bodu (generátor + V-metr + A-metr / měřič impedance)
 
-Základní laboratorní zapojení z poznámek:
+Základní laboratorní zapojení:
 
 ```text
          +-------+---( A )---+
@@ -109,7 +109,7 @@ Základní laboratorní zapojení z poznámek:
 2. Pro každý kmitočet odečteme $U$ a $I$ a vypočteme impedanci $Z(f) = \dfrac{U}{I}$ (příp. přenos $U_2 / U_1$).
 3. Naměřené body vyneseme do grafu $Z = f(f)$ nebo $U_2 = f(f)$. Z křivky určíme $f_r$, $Z_{\min}$ (resp. $Z_{\max}$), mezní kmitočty $f_1, f_2$ a činitel jakosti $Q = \dfrac{f_r}{f_2 - f_1}$.
 
-### 2. Rozmítací metoda – wobler a osciloskop *(doplnění)*
+### 2. Rozmítací metoda – wobler a osciloskop
 
 Pro rychlé zobrazení a slaďování rezonančních obvodů (např. mezifrekvenčních filtrů v přijímačích) se používá **rozmítací generátor (wobler / sweep generátor)**:
 
@@ -118,7 +118,7 @@ Pro rychlé zobrazení a slaďování rezonančních obvodů (např. mezifrekven
 - Výstupní signál z měřeného obvodu prochází **amplitudovým detektorem** (obálkovým usměrňovačem) na **svislý vstup (osu Y) osciloskopu**.
 - Na stínítku se přímo vykreslí celá rezonanční křivka v reálném čase. Pro přesné odečtení kmitočtu se do signálu přimíchávají přesné **kmitočtové značky** (*markers*).
 
-### 3. Moderní metody *(doplnění)*
+### 3. Moderní metody
 
 - **Spektrální analyzátor se sledovacím generátorem** (*tracking generator*) – zobrazuje přímo amplitudovou charakteristiku v $\text{dB}$.
 - **Vektorový obvodový analyzátor (VNA)** – měří současně amplitudovou i fázovou charakteristiku ($S$-parametry, komplexní impedanci ve Smithově diagramu).
@@ -127,9 +127,3 @@ Pro rychlé zobrazení a slaďování rezonančních obvodů (např. mezifrekven
 
 - **Zatlumení obvodu** vnitřním odporem generátoru a konečným vstupním odporem voltmetru (snižuje měřenou jakost na tzv. *zatížený činitel jakosti* $Q_z < Q_0$, rozšiřuje křivku).
 - **Vstupní kapacita sondy a přívodů** (posouvá naměřený rezonanční kmitočet $f_r$ směrem dolů).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/08-sken-01.jpg)

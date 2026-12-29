@@ -2,8 +2,6 @@
 
 > **Téma:** Princip a rozběh synchronních strojů (alternátor, synchronní motor, kompenzátor), měření odporu vinutí, charakteristiky naprázdno a nakrátko, synchronní reaktance, zatěžovací charakteristika (Mordeyovy V-křivky), fázování k síti a ztráty.
 
-*(Poznámka: Rukopisný nadpis na skenu zní „Měření točivých elektrických strojů“, obsahem otázky jsou výhradně **synchronní točivé elektrické stroje** – navazující na otázku č. 27 stejnosměrné a č. 29 asynchronní stroje.)*
-
 ## Princip a vlastnosti synchronních strojů
 
 **Synchronní stroj** je střídavý (nejčastěji třífázový) točivý stroj, jehož rotor se otáčí přesně **synchronními otáčkami $n_s$** shodnými s otáčkami točivého magnetického pole statoru (skluz $s = 0$):
@@ -24,8 +22,8 @@ kde $f$ je frekvence sítě (např. $50\,\text{Hz}$) a $p$ je počet pólových 
 
 - **Odpor vinutí:** Měří se stejnosměrným proudem (V–A metodou nebo můstkem) na všech **3 statorových vinutích** (kontroluje se jejich vzájemná symetrie) a na **1 rotorovém budicím vinutí**. Výsledky se přepočítávají na referenční teplotu $75\,^\circ\text{C}$.
 - **Spojení statorového vinutí – $\Delta$ nebo $Y$:**
-  - Poznámka z výuky uvádí známé pravidlo motorových přepínačů ($Y$ pro šetrný rozběh s nižším proudem, $\Delta$ pro trvalý chod).
-  - *Odborné upřesnění pro synchronní alternátory:* U většiny třífázových synchronních generátorů se používá **spojení do hvězdy ($Y$)** s vyvedeným uzlem (umožňuje uzemnění uzlu, eliminuje oběhové proudy 3. harmonické uvnitř smyčky a izolace vinutí je namáhána jen fázovým napětím $U/\sqrt{3}$).
+  - U motorů s přepínačem $Y/\Delta$ slouží zapojení do hvězdy ($Y$) pro šetrný rozběh s nižším proudem a trojúhelník ($\Delta$) pro trvalý chod.
+  - U většiny třífázových synchronních generátorů (alternátorů) se trvale používá **spojení do hvězdy ($Y$)** s vyvedeným uzlem (umožňuje uzemnění uzlu, eliminuje oběhové proudy 3. harmonické uvnitř smyčky a izolace vinutí je namáhána jen fázovým napětím $U/\sqrt{3}$).
 - Současně se měří **izolační odpor** všech vinutí proti kostře a mezi sebou (megaohmmetrem).
 
 ---
@@ -91,7 +89,7 @@ Všechny tři svorky statorového vinutí se **symetricky zkratují přes ampér
 
 ---
 
-## Další měření a provozní zkoušky synchronních strojů (doplnění učiva ELM)
+## Další měření a provozní zkoušky synchronních strojů
 
 ### Vnější a regulační charakteristika alternátoru
 
@@ -121,9 +119,3 @@ Celkové ztráty zahrnují:
 Účinnost se u velkých synchronních strojů stanovuje výhradně **nepřímou (ztrátovou) metodou**:
 
 $$\eta = \frac{P_2}{P_2 + \sum \Delta P} \cdot 100\,\%$$
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/28-sken-01.jpg)

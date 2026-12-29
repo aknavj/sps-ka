@@ -1,5 +1,7 @@
 # 2. Elektrická vodivost látek
 
+> **Téma:** Elektrická vodivost a měrný odpor, pásmová teorie pevných látek, vodiče, vlastní a příměsové polovodiče (typu N a P), elektrické izolanty a teplotní závislost odporu.
+
 > Vodič, polovodič, izolant – pásmová teorie pevných látek, vlastní a příměsové polovodiče, měrný odpor a teplotní závislost.
 
 ## Elektrická vodivost a měrný odpor

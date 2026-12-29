@@ -1,5 +1,7 @@
 # 25. Operační zesilovač (OZ)
 
+> **Téma:** Princip a vlastnosti ideálního i reálného operačního zesilovače (OZ), značení vývodů a základní lineární i nelineární zapojení (invertující, neinvertující, sledovač, sčítač, diferenční zesilovač, integrátor, derivátor, komparátor).
+
 ## 1. Úvod a význam operačního zesilovače
 
 **Operační zesilovač (OZ)** je stejnosměrně vázaný rozdílový zesilovač s velmi velkým napěťovým zesílením, původně určený k vykonávání matematických operací (sčítání, odečítání, násobení konstantou, integrace, derivace) v analogových počítačích. Původní realizace byla pomocí elektronek, dnes se vyrábí výhradně jako **integrované obvody** (např. klasický bipolární **µA741 / LM741**, nízkošumový **NE5532** nebo BIFET **TL071 / TL081**).

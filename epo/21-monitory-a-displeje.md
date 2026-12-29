@@ -1,5 +1,7 @@
 # 21. Monitory a displeje
 
+> **Téma:** Vývoj počítačových monitorů, princip a blokové schéma CRT obrazovek, technologie LCD-TFT, plazmových a OLED displejů, parametry monitorů, rozhraní a informační displeje.
+
 Monitory a displeje jsou základní výstupní zobrazovací zařízení počítačů a elektronických přístrojů, která převádějí elektrické signály z grafické karty nebo řídicího obvodu na lidským okem vnímatelný optický obraz.
 
 ---

@@ -165,9 +165,3 @@ U **měřicích transformátorů proudu (MTP)** a **napětí (MTN)** se kontrolu
 - **Úhlová chyba $\delta$** – fázový posuv mezi primárním a otočeným sekundárním fázorem (uvádí se v úhlových minutách).
 - Měří se rozdílovou (kompenzační) metodou porovnáním s **normálovým měřicím transformátorem** stejného převodu (např. Schering-Albertiho nebo Hohleho můstek).
 - **Důležité bezpečnostní pravidlo:** Sekundární vinutí **MTP nesmí zůstat za provozu rozpojeno** (hrozí přesycení jádra, nebezpečně vysoké napěťové špičky a zničení izolace), naopak sekundární vinutí **MTN nesmí být zkratováno**.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/26-sken-01.jpg)

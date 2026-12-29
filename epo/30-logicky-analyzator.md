@@ -1,5 +1,7 @@
 # 30. Logický analyzátor
 
+> **Téma:** Princip a blokové schéma logického analyzátoru, režimy časové (LTA) a stavové (LSA) analýzy, spouštění (triggering), dekódování protokolů a omezení měření.
+
 ## 1. Princip logického analyzátoru
 
 **Logický analyzátor (LA)** je číslicový měřicí přístroj určený ke **současnému sledování, záznamu a vyhodnocování velkého počtu digitálních signálů** (např. adresových, datových a řídicích sběrnic mikropočítačů nebo komunikačních linek).

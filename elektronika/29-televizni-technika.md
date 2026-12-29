@@ -1,5 +1,7 @@
 # 29. Televizní technika
 
+> **Téma:** Princip přenosu obrazu a prokládaného řádkování, úplný televizní obrazový signál (FBAS), systémy barevné televize (PAL, SECAM, NTSC), blokové schéma televizního přijímače a digitální vysílání (DVB, HDTV).
+
 ## 1. Princip přenosu obrazu a řádkování
 
 Lidské oko nedokáže rozlišit rychle se střídající statické obrazy a díky **setrvačnosti zraku** vnímá sled alespoň 16–25 obrázků za sekundu jako plynulý pohyb. Protože však elektrickým kanálem lze přenášet v každém okamžiku jen jedinou hodnotu napětí, je nutné dvourozměrný obraz rozložit do časové posloupnosti bodů – tento proces se nazývá **řádkování (rozklad obrazu)**.

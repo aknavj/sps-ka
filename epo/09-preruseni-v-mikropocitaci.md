@@ -1,5 +1,7 @@
 # 9. Přerušení v mikropočítači
 
+> **Téma:** Zdroje a rozdělení přerušení (hardwarová, softwarová, maskovatelná, NMI), průběh obsluhy přerušení a tabulka vektorů, řadič přerušení (8259 PIC) a srovnání metod Polling, IRQ a DMA.
+
 **Přerušení (*Interrupt*)** je mechanismus, který umožňuje procesoru na základě vnějšího nebo vnitřního signálu **okamžitě pozastavit právě vykonávaný hlavní program**, přejít na vykonání speciálního obslužného podprogramu (**ISR** – *Interrupt Service Routine*) a po jeho dokončení se plynule vrátit zpět k přerušenému programu a pokračovat v jeho běhu.
 
 Díky přerušení nemusí procesor neustále ztrácet čas opakovaným dotazováním periferních zařízení, zda jsou připravena, ale reaguje na události až ve chvíli, kdy skutečně nastanou.

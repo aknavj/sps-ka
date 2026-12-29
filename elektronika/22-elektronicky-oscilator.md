@@ -1,5 +1,7 @@
 # 22. Elektronický oscilátor
 
+> **Téma:** Princip oscilátoru, amplitudová a fázová podmínka vzniku kmitů, LC oscilátory (Meissnerův, Hartleyův, Colpittsův), RC oscilátory (Wienův, fázovací), krystalové oscilátory a kmitočtová stabilita.
+
 ## 1. Princip oscilátoru a podmínky vzniku kmitů
 
 **Elektronický oscilátor** je elektronický obvod, který přeměňuje energii stejnosměrného napájecího zdroje na energii střídavých (nejčastěji harmonických – sinusových) kmitů o určitém kmitočtu $f_0$, a to **bez vnějšího řídicího signálu**.

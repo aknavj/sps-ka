@@ -102,7 +102,7 @@ Charakteristika naprázdno udává závislost indukovaného (svorkového) napět
 
 ---
 
-## Další charakteristiky a zkoušky ss strojů (doplnění učiva ELM)
+## Další charakteristiky a zkoušky ss strojů
 
 ### Charakteristiky dynama
 
@@ -131,9 +131,3 @@ Měří se při napájení jmenovitým napětím $U = U_N$ a postupném zatěžo
 - **Nepřímá (ztrátová) metoda:** Sečtou se jednotlivé změřené a vypočtené ztráty:
   $$\sum \Delta P = \Delta P_{\text{Cu,kotvy}} + \Delta P_{\text{Cu,buzení}} + \Delta P_{\text{kartáčů}} + \Delta P_{\text{Fe}} + \Delta P_{\text{mech}} + \Delta P_{\text{dod}}$$
   kde ztráty na uhlíkových kartáčích jsou přibližně $\Delta P_{\text{kartáčů}} \approx 2\,\text{V} \cdot I_k$ a součet $\Delta P_{\text{Fe}} + \Delta P_{\text{mech}}$ se určí chodem stroje naprázdno jako motoru při jmenovitých otáčkách a napětí.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/27-sken-01.jpg)

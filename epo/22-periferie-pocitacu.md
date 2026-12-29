@@ -1,5 +1,7 @@
 # 22. Periferie počítačů – vstupní, výstupní zařízení a rozhraní
 
+> **Téma:** Vstupní a výstupní periferní zařízení PC – tiskárny (jehličkové, inkoustové, laserové, termální), plotry, klávesnice, polohovací zařízení, skenery a komunikační porty.
+
 **Periferní zařízení (periferie)** jsou vnější zařízení připojovaná k počítači za účelem vstupu dat od uživatele (klávesnice, myš, skener), výstupu výsledků (tiskárna, plotr, monitor, reproduktory) nebo obousměrné komunikace a přenosu dat.
 
 ---

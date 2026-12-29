@@ -107,7 +107,7 @@ flowchart LR
   4. Postup se opakuje postupně pro další nižší bity až po LSB.
 - **Vlastnosti:** Pro $n$-bitový převod potřebuje přesně **$n$ hodinových taktů** (rychlost řádově stovky kS/s až jednotky MS/s, rozlišení běžně 10–18 bitů). Vyžaduje kvalitní obvod Sample & Hold, aby se $U_x$ během $n$ kroků neměnilo.
 
-### c) Integrační A/D převodník s dvojí integrací (Dual-Slope) *(doplnění – základ klasických DVM)*
+### c) Integrační A/D převodník s dvojí integrací (Dual-Slope) (základ klasických DVM)
 
 Nejrozšířenější A/D převodník v ručních a laboratorních číslicových voltmetrech a multimetrech:
 1. **Fáze integrace ($T_1 = \text{konst.}$):** Integrátor integruje měřené napětí $U_x$ po přesně stanovenou pevnou dobu $T_1$ (odměřenou pevným počtem $N_1$ hodinových impulzů). Výstupní napětí integrátoru dosáhne hodnoty $U_{\text{int}} = -\frac{U_x \cdot T_1}{R C}$.
@@ -147,9 +147,3 @@ $$
   - **CMRR** (*Common Mode Rejection Ratio*) – potlačení souhlasného rušení mezi měřicími svorkami a ochrannou zemí (typicky $> 120\text{ dB}$).
 - **Výhody DVM oproti analogovým voltmetrům:** vysoká přesnost (až řádově ppm), jednoznačné čtení bez chyby paralaxy, automatické přepínání rozsahů (*autoranging*) a indikace polarity, snadná komunikace s PC a datalogging.
 - **Nevýhoda:** pomalejší reakce a hůře čitelné trendy při ladění obvodů na maximum/minimum (moderní multimetry to řeší pomocným analogovým sloupcovým ukazatelem – **bargrafem**).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Elektronické číslicové voltmetry](obrazky/16-sken-01.jpg)

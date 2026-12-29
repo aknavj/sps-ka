@@ -1,5 +1,7 @@
 # 19. Síťové karty pro PC
 
+> **Téma:** Blokové schéma síťové karty (NIC), fyzická MAC adresa, standardy kabelového Ethernetu (IEEE 802.3), bezdrátové karty Wi-Fi (IEEE 802.11), ovladače a komunikační protokoly.
+
 **Síťová karta** (NIC – *Network Interface Card*, *netcard*, síťový adaptér) je hardwarové rozhraní, které umožňuje připojení počítače k počítačové síti (LAN, případně bezdrátové WLAN) a zprostředkovává fyzickou i linkovou komunikaci (1. a 2. vrstva referenčního modelu ISO/OSI).
 
 ---
@@ -48,7 +50,7 @@ Data se uvnitř počítače a po paralelní sběrnici přenášejí po skupinác
 - **Při příjmu:** Transceiver signál dekóduje zpět na bity, MAC řadič ověří CRC a porovná cílovou adresu (zda rámec patří této kartě, případně zda jde o *broadcast/multicast*), a platná data předá operačnímu systému.
 
 ### MAC adresa (*Media Access Control*)
-- Jedinečná fyzická adresa síťové karty vypálená výrobcem do její EEPROM (pozn.: v některých starších poznámkách se chybně uvádí 64 bitů, ale standardní Ethernet MAC adresa / EUI-48 je **48bitová**; 64bitová varianta EUI-64 se používá jen u speciálních protokolů, např. FireWire, ZigBee nebo odvození IPv6 rozhraní).
+- Jedinečná fyzická adresa síťové karty vypálená výrobcem do její EEPROM. Standardní Ethernet MAC adresa (**EUI-48**) je **48bitová** (64bitová varianta EUI-64 se používá jen u speciálních protokolů, např. FireWire, ZigBee nebo pro odvození identifikátoru rozhraní IPv6).
 - Zapisuje se jako **6 dvojic hexadecimálních číslic** oddělených dvojtečkou nebo pomlčkou, např. `00:1A:2B:3C:4D:5E`.
 - **Struktura 48bitové MAC adresy:**
   - **Prvních 24 bitů (3 bajty) – OUI (*Organizationally Unique Identifier*):** Jednoznačný identifikátor výrobce přidělovaný organizací IEEE (např. Intel, Cisco, 3Com).

@@ -4,7 +4,7 @@
 
 ---
 
-## Zapojení měřicího pracoviště *(doplnění)*
+## Zapojení měřicího pracoviště
 
 Pro komplexní proměření nízkofrekvenčního (nf) elektronického zesilovače se sestavuje standardní měřicí řetězec:
 
@@ -146,7 +146,7 @@ Měří se při referenčním kmitočtu $f = 1\,\text{kHz}$ na jmenovité uměl�
 
 ---
 
-## 5. Další důležitá měření na zesilovačích *(doplnění)*
+## 5. Další důležitá měření na zesilovačích
 
 ### Měření vstupního odporu $R_{\text{vst}}$
 
@@ -179,9 +179,3 @@ Na vstup přivedeme **obdélníkový signál** a na osciloskopu sledujeme deform
 - **sklon střechy impulzu** (pokles) při nízkých kmitočtech ($50\text{–}100\,\text{Hz}$) vypovídá o omezení dolního mezního kmitočtu $f_D$,
 - **doba náběhu $t_r$** (od $10\,\%$ do $90\,\%$) a případné **překmity** při vyšších kmitočtech ($10\,\text{kHz}$) vypovídají o horním mezním kmitočtu ($f_H \approx \dfrac{0{,}35}{t_r}$) a stabilitě zpětné vazby,
 - **rychlost přeběhu (*slew rate*)** pro velké rozkmity: $SR = \left.\dfrac{\Delta U_2}{\Delta t}\right|_{\max}$ $[\text{V}/\mu\text{s}]$.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/10-sken-01.jpg)

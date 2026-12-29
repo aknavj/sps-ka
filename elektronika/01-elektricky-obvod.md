@@ -1,5 +1,7 @@
 # 1. Elektrický obvod
 
+> **Téma:** Definice a části elektrického obvodu, základní elektrické veličiny, Ohmův a Kirchhoffovy zákony, ideální a reálné zdroje, pasivní součástky, schematické značky a jejich sériové/paralelní řazení.
+
 > Schéma, základní součástky, elektrické veličiny, Ohmův a Kirchhoffovy zákony, zdroje, výkon a řazení prvků.
 
 ## Definice a části elektrického obvodu

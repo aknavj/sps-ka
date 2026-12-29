@@ -1,5 +1,7 @@
 # 7. Polovodičové součástky bez přechodu
 
+> **Téma:** Princip, charakteristiky a praktické použití polovodičových součástek bez PN přechodu – varistorů (VDR), termistorů (NTC, PTC), magnetorezistorů a Hallových článků.
+
 > Varistor, termistor (NTC a PTC), magnetorezistor a Hallův článek – fyzikální princip, charakteristiky, vzorce a použití.
 
 Polovodičové součástky bez PN přechodu jsou tvořeny homogenním nebo polykrystalickým polovodičem. Využívají závislost elektrického odporu (případně generovaného napětí) na různých neelektrických či elektrických vlivech: **napětí** (varistor), **teplotě** (termistor), **magnetickém poli** (magnetorezistor, Hallův článek) nebo **světle** (fotorezistor).

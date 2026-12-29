@@ -1,5 +1,7 @@
 # 11. Paměti v počítačích
 
+> **Téma:** Hierarchie a rozdělení pamětí, polovodičové paměti RAM (SRAM, DRAM, SDRAM, DDR), nevolatilní paměti ROM/PROM/EPROM/EEPROM/Flash a základní parametry a organizace pamětí.
+
 **Paměť** je klíčová součást počítače určená k uchovávání programů (instrukcí) a zpracovávaných dat v binární formě. Protože neexistuje jediná ideální paměť, která by byla současně extrémně rychlá, levná, energeticky nezávislá a měla obrovskou kapacitu, používají počítače **paměťovou hierarchii**.
 
 ---

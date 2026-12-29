@@ -1,5 +1,7 @@
 # 32. Obvody MICROWIRE a I²C
 
+> **Téma:** Princip činnosti, signálové vodiče, adresování a časování sériových sběrnic I²C (IIC) a MICROWIRE / SPI, jejich vzájemné srovnání a typické integrované obvody.
+
 Sériové sběrnice **I²C** a **MICROWIRE** slouží ke snadnému, ekonomickému a prostorově úspornému propojení mikrokontrolérů (procesorů) s periferními integrovanými obvody na jedné desce plošných spojů nebo na krátké vzdálenosti (typicky do $1\text{ m}$). Oproti paralelním sběrnicím dramaticky snižují počet vývodů pouzder i počet vodivých cest na plošném spoji.
 
 ---

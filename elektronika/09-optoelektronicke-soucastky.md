@@ -1,5 +1,7 @@
 # 9. Optoelektronické součástky
 
+> **Téma:** Zdroje optického záření (LED, laserová dioda), zobrazovací prvky (LCD, OLED, obrazovky), detektory světla (fotorezistor, fotodioda, fototranzistor, fotovoltaický článek) a optočleny.
+
 > Zdroje záření (LED, laserová dioda, OLED), zobrazovače (LCD, CRT obrazovka, plazma), detektory (fotorezistor, fotodioda, fototranzistor, fotovoltaický článek) a optočlen.
 
 **Optoelektronika** je obor elektroniky, který se zabývá vzájemnou přeměnou elektrických a optických signálů (světelného, infračerveného nebo ultrafialového záření). Optoelektronické součástky rozdělujeme na:

@@ -1,5 +1,7 @@
 # 27. Modulace a demodulace
 
+> **Téma:** Význam modulace, analogové spojité modulace (AM, FM, PM), impulsní modulace (PAM, PWM, PFM, PPM, PCM), digitální klíčování (ASK, FSK, PSK, QAM) a principy demodulace.
+
 ## 1. Význam modulace ve sdělovací technice
 
 **Modulace** je proces, při kterém se jeden nebo více parametrů **nosného signálu** (obvykle vysokofrekvenční harmonické vlny nebo sledu impulsů) mění v závislosti na okamžité hodnotě užitečného **modulačního (informačního) signálu** (řeč, hudba, obraz, digitální data).

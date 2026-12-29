@@ -1,5 +1,7 @@
 # 21. Zpětná vazba zesilovače
 
+> **Téma:** Definice a rovnice zpětné vazby (Blackův vztah), kladná a záporná zpětná vazba, čtyři základní druhy záporné zpětné vazby (napěťová/proudová, sériová/paralelní) a jejich vliv na parametry zesilovače.
+
 ## 1. Definice a princip zpětné vazby
 
 **Zpětná vazba** vzniká, převede-li se část výstupního signálu zpět na vstup zesilovače, kde se skládá se vstupním signálem a výsledný signál opět prochází zesilovačem.

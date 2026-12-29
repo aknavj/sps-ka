@@ -1,5 +1,7 @@
 # 29. Základní desky
 
+> **Téma:** Formáty základních desek (AT, ATX, microATX, Mini-ITX), patice procesorů, čipová sada, paměťové a rozšiřující sloty, BIOS/UEFI a napájecí zdroje PC (AT/ATX, napěťové větve).
+
 ## 1. Základní charakteristika a historie
 
 **Základní deska** (angl. *motherboard*, *mainboard*, *system board*, u počítačů Apple *logic board*, slangově *mobo*) je hlavní deska plošných spojů v osobních počítačích a dalších složitějších elektronických systémech. Fyzicky i elektricky propojuje všechny klíčové součásti počítače – procesor, operační paměť, čipovou sadu, rozšiřující karty, diskové jednotky a vnější rozhraní – a zajišťuje jejich vzájemnou komunikaci i distribuci napájení.

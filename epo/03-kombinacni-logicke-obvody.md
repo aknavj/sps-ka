@@ -1,5 +1,7 @@
 # 3. Kombinační logické obvody
 
+> **Téma:** Logické funkce dvou proměnných, Booleova algebra a De Morganovy zákony, minimalizace logických funkcí pomocí Karnaughovy mapy, schematické značky a úpravy logických hradel, základní integrované obvody řady 74xx a standardní kombinační obvody (sčítačky, dekodéry, kodéry, multiplexory, demultiplexory, komparátory).
+
 **Kombinační logické obvody** jsou takové číslicové obvody, jejichž výstupní hodnoty v daném okamžiku závisí **pouze na okamžitých hodnotách vstupních proměnných** (nemají paměť ani vnitřní stav, na rozdíl od sekvenčních obvodů). V číslicové technice existuje mnoho typů logických funkcí, které se uplatňují v různých logických hradlech. Hradla jsou součástí větších celků, jako jsou různé integrované obvody, které slouží k sestavení složitějších kombinačních i sekvenčních obvodů.
 
 ---
@@ -33,8 +35,6 @@ Pro dvě vstupní binární proměnné $x, y$ existují $2^2 = 4$ vstupní kombi
    - $f_4 = \bar{x} \cdot y$ – **zpětná inhibice**
    - $f_{13} = \bar{x} + y$ – **implikace** ($x \Rightarrow y$)
    - $f_{11} = x + \bar{y}$ – **zpětná implikace** ($y \Rightarrow x$)
-
-![Ručně psané poznámky – logické funkce a úvod do minimalizace](obrazky/03-sken-01.gif)
 
 ---
 
@@ -107,6 +107,21 @@ Zadána je funkce 4 proměnných $f(a, b, c, d) = \Sigma(0, 2, 5, 8, 9, 10, 11, 
 | **`10` (2)** | **1** *(2)* | 0 *(6)* | 0 *(14)* | **1** *(10)* |
 
 #### Nalezené smyčky a výsledná funkce
+
+```text
+                       a (sloupce 11, 10)
+                     +-------------------+
+            cd \ ab  | 00   01   11   10 |
+            ---------+-------------------+
+              00     |[1]   0    0  ([1])|  <-- smyčka 2: čtyři rohy {0,2,8,10} -> b̄·d̄
+              01     | 0  <[1]  [1]> (1) |  <-- smyčka 3: dvojice {5,13}        -> b·c̄·d
+              11     | 0    0    0   (1) |  <-- smyčka 1: sloupec {8,9,11,10}   -> a·b̄
+              10     |[1]   0    0  ([1])|
+            ---------+-------------------+
+                           +--------+
+                           b (sloupce 01, 11)
+```
+
 1. **Pravý sloupec** (políčka `8, 9, 11, 10` – čtveřice): nemění se $a=1, b=0 \Rightarrow \mathbf{a\bar{b}}$.
 2. **Čtyři rohová pole** (políčka `0, 2, 8, 10` – cyklická čtveřice přes okraje): nemění se $b=0, d=0 \Rightarrow \mathbf{\bar{b}\bar{d}}$.
 3. **Vnitřní dvojice** (políčka `5, 13`): nemění se $b=1, c=0, d=1 \Rightarrow \mathbf{b\bar{c}d}$.
@@ -114,8 +129,6 @@ Zadána je funkce 4 proměnných $f(a, b, c, d) = \Sigma(0, 2, 5, 8, 9, 10, 11, 
 Výsledná minimalizovaná funkce:
 
 $$f(a, b, c, d) = a\bar{b} + \bar{b}\bar{d} + b\bar{c}d$$
-
-![Ručně psané poznámky – Karnaughova mapa a řešený příklad](obrazky/03-sken-02.gif)
 
 ---
 
@@ -133,9 +146,40 @@ $$f(a, b, c, d) = a\bar{b} + \bar{b}\bar{d} + b\bar{c}d$$
 | **NAND** | Negovaný součin | `[ & ]○` | $f = \overline{x \cdot y}$ |
 | **XNOR (NXOR)** | Ekvivalence | `[ =1 ]○` (nebo `=` s negací) | $f = \overline{x \oplus y}$ |
 
+```text
+    OR (+)          AND (·)          NOT (x̄)           XOR (≠)
+  x --+---+       x --+---+                          x --+----+
+      | ≥1|-- f       | & |-- f    x --+---+             | =1 |-- f
+  y --+---+       y --+---+            | 1 |o-- x̄    y --+----+
+                                       +---+
+
+    NOR             NAND             XNOR (NXOR)
+  x --+---+       x --+---+        x --+----+
+      | ≥1|o-- f      | & |o-- f       | =1 |o-- f
+  y --+---+       y --+---+        y --+----+
+```
+
 ### Úpravy hradel
 
 V praxi nemáme vždy k dispozici libovolný typ hradla nebo potřebný počet vstupů, proto hradla upravujeme:
+
+```text
+  1) NAND jako negátor (NOT):
+       x --+--+---+               x ----+---+
+           |  | & |o-- x̄                | & |o-- x̄
+           +--+---+             "1" ----+---+
+
+  2) NOR jako negátor (NOT):
+       x --+--+---+               x ----+---+
+           |  | ≥1|o-- x̄                | ≥1|o-- x̄
+           +--+---+             "0" ----+---+
+
+  3) Rozšíření vstupů (kaskádování – platí pro AND a OR, NEPLATÍ přímo pro NAND a NOR):
+       x --+---+              x --+---+                  x --+---+              x --+---+
+       y --| & |-- f   ===    y --| & |-+---+            y --| ≥1|-- f   ===    y --| ≥1|-+---+
+       z --+---+                  +---+ | & |-- f        z --+---+                  +---+ | ≥1|-- f
+                              z --------+---+                                   z --------+---+
+```
 
 1. **Hradlo NAND jako negátor (NOT):**
    - Spojíme oba vstupy dohromady: $\overline{x \cdot x} = \bar{x}$, **nebo**
@@ -164,7 +208,30 @@ Pro funkci $f(a,b,c,d) = a\bar{b} + \bar{b}\bar{d} + b\bar{c}d$ pomocí dvouvstu
   - 3. a 4. hradlo v kaskádě (třívstupový AND): $(b \cdot \bar{c}) \cdot d$,
 - **2× dvouvstupové OR** v kaskádě (třívstupový OR): $(a\bar{b} + \bar{b}\bar{d}) + b\bar{c}d = f$.
 
-![Ručně psané poznámky – značky hradel, úpravy hradel, IO 7400/7402/7404 a schéma obvodu](obrazky/03-sken-03.jpg)
+```text
+  a   b   c   d     b̄   c̄   d̄
+  |   |   |   |     |   |   |
+  +---+---+---+-----+---+---+----+---+
+  |   |   |   |     +-------+----| & |------+
+  |   |   |   |     |   |   |    +---+      |      +---+
+  |   |   |   |     |   |   |   (a·b̄)       +------|   |
+  |   |   |   |     |   |   |                      | ≥1|----+
+  |   |   |   |     +---+---+----+---+      +------|   |    |
+  |   |   |   |     |   |   +----| & |------+      +---+    |
+  |   |   |   |     |   |   |    +---+                      |      +---+
+  |   |   |   |     |   |   |   (b̄·d̄)                       +------|   |
+  |   |   |   |     |   |   |                                      | ≥1|--- f(a,b,c,d)
+  |   +---+---+-----+---+---+----+---+                      +------|   |
+  |   |   |   |     |   +---+----| & |----+---+             |      +---+
+  |   |   |   |     |   |   |    +---+    | & |-------------+
+  |   |   |   +-----+---+---+-------------|   |
+  |   |   |   |     |   |   |    (b·c̄)    +---+
+  |   |   |   |     |   |   |            (b·c̄·d)
+  |   |   |   |     |   |   |
+  |   +---+---+-[1]o+   |   |   (invertory NOT: b -> b̄, c -> c̄, d -> d̄)
+  |       +---+---[1]o--+   |
+  |           +-----[1]o----+
+```
 
 ---
 

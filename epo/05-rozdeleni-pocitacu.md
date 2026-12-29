@@ -1,5 +1,7 @@
 # 5. Rozdělení počítačů
 
+> **Téma:** Rozdělení počítačů podle principu zpracování dat na číslicové (digitální), analogové a hybridní, jejich srovnání a moderní kategorizace počítačových systémů.
+
 **Počítač** je stroj (technický systém) určený ke zpracování informací (dat). Z teoretického hlediska jde u číslicového počítače o programovatelný sekvenční automat, jehož chování je určeno **programem** – tedy uspořádanou posloupností instrukcí.
 
 Základní rozdělení počítačů podle způsobu reprezentace a zpracování dat rozlišuje počítače **číslicové (digitální)**, **analogové** a **hybridní**.

@@ -106,6 +106,23 @@ Měření stejnosměrných charakteristik tranzistoru slouží k **určování s
 
 Statické chování bipolárního tranzistoru v zapojení SE plně popisují čtyři vzájemně provázané charakteristiky, které se vynášejí do společného čtyřkvadrantového souřadného systému (osy: nahoru $I_C\,[\text{mA}]$, doprava $U_{CE}\,[\text{V}]$, doleva $I_B\,[\mu\text{A}]$, dolů $U_{BE}\,[\text{V}]$):
 
+```text
+                                I_C [mA]
+                                   ▲
+                 II. převodní      │  :    I. výstupní (I_B = konst.)
+               I_C = f(I_B)   \    │  :  ┌────────────────── I_B3
+                               \   │  : /─────────────────── I_B2
+                                \  │  :/──────────────────── I_B1
+                                 \ │  /───────────────────── I_B0
+  I_B [µA] ◄──────────────────────┼─┴────────────────────────► U_CE [V]
+                             ____/│    \  (čárkovaně: mez saturace)
+                           _/     │     \___
+                III. vstupní      │         \_______
+               I_B = f(U_BE)      │    IV. zpětného působení
+                                  ▼       U_BE = f(U_CE)
+                               U_BE [V]
+```
+
 | Kvadrant | Název charakteristiky | Matematický zápis | Parametr (konst.) | Praktický význam |
 | :---: | :--- | :--- | :--- | :--- |
 | **I.** | **Výstupní** | $I_C = f(U_{CE})$ | $I_B = \text{konst.}$ | Volba pracovního bodu, saturační oblast, zatěžovací přímka, hyperbola $P_{C\max}$ |
@@ -170,16 +187,10 @@ $$
 
 ---
 
-## 7. Doplnění: Měření dalších aktivních součástek a charakterograf
+## 7. Měření dalších aktivních součástek a charakterograf
 
 - **Unipolární tranzistory (JFET, MOSFET):** jsou řízeny napětím $U_{GS}$ při prakticky nulovém proudu řídicí elektrody ($I_G \approx 0$). Měří se:
   - **převodní charakteristika** $I_D = f(U_{GS})$ při $U_{DS} = \text{konst.}$ – určuje se závěrné/prahové napětí ($U_P$, resp. $U_{GS(\text{th})}$) a proud $I_{DSS}$ při $U_{GS} = 0$,
   - **výstupní charakteristiky** $I_D = f(U_{DS})$ při $U_{GS} = \text{konst.}$ – ohmická (lineární) oblast a saturační oblast; u spínacích MOSFETů se z ohmické oblasti určuje odpor v sepnutém stavu $R_{DS(\text{on})} = U_{DS} / I_D$.
 - **Tyristory a triaky:** měří se zápalné napětí a proud řídicí elektrody ($U_{GT}, I_{GT}$), přídržný proud $I_H$ a úbytek napětí v propustném směru $U_T$.
 - **Charakterograf (osciloskopické měření charakteristik):** přístroj, který na součástku přivádí stupňovitý řídicí proud/napětí (např. $I_B$) a periodicky rozmítané (nebo pulzní) napětí $U_{CE}$ a na obrazovce v režimu **X–Y** zobrazí celou soustavu výstupních charakteristik najednou. Výhodou pulzního měření je minimální oteplování měřené součástky.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Měření statických charakteristik aktivních součástek](obrazky/11-sken-01.jpg)

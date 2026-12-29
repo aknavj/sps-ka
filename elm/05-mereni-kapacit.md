@@ -84,6 +84,22 @@ Výhodou Scheringova můstku je, že výsledky pro $C_x$ i $R_x$ **nezávisí na
 
 Elektrolytické kondenzátory jsou polarizované – pro správnou funkci musí být přiloženo **stejnosměrné polarizační napětí** správné polarity, na které je superponováno jen malé střídavé měřicí napětí.
 
+```text
+                                 o
+                                / \
+       o---+       +------- C_x,R_x C_N (normál)
+           ) || (  |          /       \
+       ~   ) || ( -+        (A)-||-(NI)-(B)
+           ) || (  |          \ C_b   /
+       o---+  |    |      R_3 (↑)   R_4 || C_4 (↑)
+              |    |            \   /
+            [ R ] === C_b         o
+              |    |              |
+           + [===] |              |
+             U_ss  |              |
+           -  +----+--------------+
+```
+
 - Do obvodu se připojuje **stejnosměrný zdroj** (baterie) přes ochranný/oddělovací rezistor a blokovací kondenzátor $C_b$ (s velkou kapacitou, který zkratuje střídavou složku kolem zdroje).
 - Střídavý zdroj je připojen přes **oddělovací transformátor** (aby ss zdroj nebyl zkratován).
 - Před nulový indikátor `NI` je zařazen **vazební kondenzátor $C_b$**, který zablokuje stejnosměrný proud do indikátoru.
@@ -109,7 +125,7 @@ Z naměřeného efektivního napětí $U_C$ a proudu $I_C$ vypočteme kapacitní
 
 $$X_C = \frac{U_C}{I_C}, \qquad X_C = \frac{1}{2\pi f C} \qquad \Longrightarrow \qquad C = \frac{1}{2\pi f X_C} = \frac{I_C}{2\pi f U_C}$$
 
-*(Pozn.: V rukopisu na straně 2 je v posledním vzorci drobný přepis $X_L$ místo $X_C$. Pro přesné měření musí být zdroj čistě harmonický, protože vyšší harmonické procházejí kondenzátorem snadněji – $X_{C,n} = X_C / n$ – a zkreslují proud $I_C$!)*
+*(Pozn.: Pro přesné měření musí být zdroj čistě harmonický, protože vyšší harmonické procházejí kondenzátorem snadněji – $X_{C,n} = X_C / n$ – a zkreslují proud $I_C$.)*
 
 ---
 
@@ -165,18 +181,10 @@ $$C_x = C_{N1} - C_{N2}$$
 
 ---
 
-## 4. Další a moderní metody měření kapacit *(doplnění)*
+## 4. Další a moderní metody měření kapacit
 
 - **Časová (nabíjecí/vybíjecí) metoda v digitálních multimetrech:** kondenzátor $C_x$ se nabíjí **konstantním proudem $I_0$** z napětí $U_1$ na $U_2$ a měří se doba nabíjení $\Delta t$:
   $$C_x = \frac{I_0 \cdot \Delta t}{U_2 - U_1}$$
   Případně se měří perioda RC relaxačního oscilátoru, v němž je $C_x$ zapojen.
 - **Digitální automatické LCR metry:** napájejí $C_x$ definovaným sinusovým napětím (obvykle $100\,\text{Hz}, 1\,\text{kHz}, 10\,\text{kHz}, 100\,\text{kHz}$), měří vektorově napětí a proud (včetně fázového posunu $\varphi$) a přímo zobrazují $C_x$, ESR, $\tan\delta$ i $Q$.
 - **Q-metr:** měření malých kapacit a jejich ztrátového činitele $\tan\delta$ na vysokých kmitočtech (viz otázka č. 9).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/05-sken-01.jpg)
-
-![Původní poznámky – strana 2](obrazky/05-sken-02.jpg)

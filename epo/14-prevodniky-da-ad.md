@@ -1,5 +1,7 @@
 # 14. Převodníky D/A a A/D – princip, druhy, vlastnosti
 
+> **Téma:** Princip A/D převodu (vzorkování, Shannon-Kotelnikův teorém, kvantování), druhy A/D převodníků (paralelní Flash, aproximační SAR, integrační Dual-Slope, Sigma-Delta), princip a druhy D/A převodníků (PWM, váhový rezistorový, příčkový R–2R) a základní parametry převodníků.
+
 Převodníky slouží k převodu spojitých **analogových signálů** (napětí, proud) na nespojité **číslicové (digitální) signály** (binární čísla) a naopak. Představují nezbytné rozhraní mezi analogovým reálným světem (senzory, mikrofony, reproduktory, akční členy) a číslicovými systémy (počítači, mikrokontroléry, DSP).
 
 ---
@@ -18,11 +20,36 @@ kde $f_{\text{vz}}$ je vzorkovací frekvence a $f_m$ je nejvyšší frekvence ob
 - **Příklad z praxe:** U záznamu hudby na audio CD je použita vzorkovací frekvence **$f_{\text{vz}} = 44{,}1\text{ kHz}$**, takže lze bez zkreslení zachytit zvuky až do frekvence cca **$22\text{ kHz}$**, což plně dostačuje pro rozsah slyšitelnosti lidského ucha ($20\text{ Hz}$ až $16\text{–}20\text{ kHz}$). Pokud by byl signál vzorkován nižší frekvencí, docházelo by ke zkreslení zvanému **aliasing** (proto se před převodník řadí dolnopropustný *anti-aliasing* filtr).
 - **Vzorkovač (obvod S&H – *Sample and Hold*):** V nejjednodušším pojetí je realizován pomocí **integračního RC článku** (případně elektronického spínače a paměťového kondenzátoru $C$). Kondenzátor se nabije na okamžitou hodnotu vstupního napětí $u(t)$ a po dobu vlastního A/D převodu tuto hodnotu $u'(t)$ udržuje konstantní, aby se napětí během převodu neměnilo.
 
+```text
+  Vzorkování harmonického signálu (>= 2 vzorky/periodu):    Vzorkovací (integrační) RC článek:
+
+    u ^                                                            R
+      |    .---.                                           o-----[===]-----+-----o
+      |   / |   \            .---.                                         |
+      |  /  |    \          / |                           u(t)           ===== C  u'(t)
+    --+-----+-----+--------+--+------> t                                   |
+      |  1. |  2.  \  |   /   | 2. vzorek                  o---------------+-----o
+      | vz. | vz.   '---'     |
+```
+
 ### b) Kvantování (Quantization)
 - Kvantizátor přiřazuje každé naměřené analogové hodnotě vzorku nejbližší z konečného počtu diskrétních kvantizačních hladin (celé číslo zakódované v binární soustavě).
 - Výsledkem je schodovitý průběh signálu. Rozdíl mezi skutečnou analogovou hodnotou a přiřazenou kvantizační úrovní se nazývá **kvantizační chyba** (kvantizační šum) – nelze ji zpětně odstranit, lze ji pouze zmenšit zvýšením počtu bitů převodníku.
 
-![Ručně psané poznámky – A/D převodníky: vzorkování, kvantování, paralelní a aproximační ADC](obrazky/14-sken-01.jpg)
+```text
+  Kvantování navzorkovaného signálu (spojitý průběh vs. schodovitý signál po kvantování):
+
+    u ^
+    4 |              +-----+     <-- průběh po kvantování (diskrétní hladiny 1..4)
+      |            .-+---. |
+    3 |          ./  |   |.+---+
+      |        +-----+   |     | <-- původní spojitý analogový signál
+    2 |       /|         |     |
+      |     +-+          |     |
+    1 |    /|            |     |
+      +---+--+-----------+-----+---> t
+          t1 t2    t3    t4   t5   (okamžiky vzorků)
+```
 
 ---
 
@@ -37,7 +64,7 @@ kde $f_{\text{vz}}$ je vzorkovací frekvence a $f_m$ je nejvyšší frekvence ob
 
 #### 2. Aproximační ADC (SAR – *Successive Approximation Register*)
 - Převodník s postupnou aproximací postupně nastavuje vnitřní srovnávací napětí $U_K$ tak, aby se co nejpřesněji dorovnalo vstupnímu napětí $U_x$.
-- V klasickém principu (jak uvádějí i poznámky) se srovnávací napětí nastavuje postupným spínáním (přemosťováním) přesné sady odporů v řadě (resp. pomocí vnitřního D/A převodníku) a porovnává se jedním komparátorem s $U_x$.
+- V klasickém principu se srovnávací napětí nastavuje postupným spínáním (přemosťováním) přesné sady odporů v řadě (resp. pomocí vnitřního D/A převodníku) a porovnává se jedním komparátorem s $U_x$.
 - **Princip binárního půlení intervalu:** Řídicí registr SAR testuje jednotlivé bity od nejvýznamnějšího (**MSB**) po nejméně významný (**LSB**). Nejprve nastaví MSB na `1` ($U_K = \frac{1}{2} U_{\text{ref}}$):
   - Pokud $U_x \ge U_K$, bit zůstane `1`.
   - Pokud $U_x < U_K$, bit se vynuluje zpět na `0`.
@@ -65,23 +92,46 @@ $$T_2 = T_1 \cdot \frac{U_x}{U_{\text{ref}}}$$
 
 D/A převodník převádí číslicové (binární) údaje na spojité analogové elektrické veličiny (napětí nebo proud).
 
-![Ručně psané poznámky – D/A převodníky: PWM a váhový převodník](obrazky/14-sken-02.jpg)
-
 ### Typy D/A převodníků
 
 #### 1. Převodník s pulzně šířkovou modulací (PWM)
 - Generuje periodický obdélníkový signál o konstantní periodě $T$ a konstantní amplitudě $A$ ($U_{\max}$), u kterého se podle digitální hodnoty mění šířka (doba trvání) impulzu $t_i$ (tj. **střída** $\frac{t_i}{T}$).
 - Následný dolnopropustný RC filtr (integrátor) signál vyhladí na jeho **střední hodnotu $U_{\text{stř}}$**. Z rovnosti ploch $S_1 = S_2$ (kde plocha obdélníku za periodu $S_1 = T \cdot U_{\text{stř}}$ odpovídá ploše impulzu $S_2 = t_i \cdot A$) plyne vztah:
 
+```text
+    u ^    |<------ T ------>|
+  U_max ---+-------+         +-------+         S_1 = S_2
+      |    |///////|         |       |         S_1 = T · U_stř  (celková střední plocha)
+      |    |//S_1//|         |       |         S_2 = t_i · U_max (plocha impulzu)
+  U_stř ---+-------+---------+-------+---
+      |    |       |///S_2///|       |         ==> U_stř = U_max · (t_i / T)
+      +----+-------+---------+-------+-----> t
+           |<-t_i->|
+```
+
 $$U_{\text{stř}} = A \cdot \frac{t_i}{T}$$
 
-- *Příklad z poznámek:* U 3bitového PWM převodníku s $U_{\max} = 7\text{ V}$ je perioda rozdělena na 7 kroků (resp. 8 úrovní 0 až 7); při $t_i = 3$ dílky z 7 je $U_{\text{stř}} = 7 \cdot \frac{3}{7} = 3\text{ V}$.
+- *Příklad:* U 3bitového PWM převodníku s $U_{\max} = 7\text{ V}$ je perioda rozdělena na 7 kroků (resp. 8 úrovní 0 až 7); při $t_i = 3$ dílky ze 7 je $U_{\text{stř}} = 7 \cdot \frac{3}{7} = 3\text{ V}$.
 - **Výhody:** Extrémně jednoduchý a levný (běžně integrován v mikrokontrolérech pomocí časovačů), vysoká linearita.
 - **Nevýhody:** Nízká rychlost (omezeno časovou konstantou výstupního RC filtru) a zbytkové zvlnění výstupního napětí.
 
 #### 2. Váhový D/A převodník (s váhovými rezistory)
 - Jednotlivé datové bity ($D_0, D_1, D_2, \dots, D_{n-1}$) spínají referenční napětí přes **váhové rezistory**, jejichž hodnoty jsou odstupňovány v mocninách dvojky ($R, 2R, 4R, 8R, \dots, 2^{n-1}R$).
 - Proudy z jednotlivých větví jsou úměrné binární váze příslušného bitu a sčítají se v uzlu (buď přes společný rezistor $R$, nebo přesněji na invertujícím vstupu **sčítacího operačního zesilovače**).
+
+```text
+  4bitový váhový D/A převodník (se sčítacím operačním zesilovačem):
+
+  D_3 (MSB) o---[  R ]---+           +-----[ R_zp ]-----+
+                         |           |                  |
+  D_2       o---[ 2R ]---+           |    |\            |
+                         +-----------+----|-\           |
+  D_1       o---[ 4R ]---+                |  >----------+---o U_výst
+                         |           +----|+/
+  D_0 (LSB) o---[ 8R ]---+           |    |/
+                                    GND
+```
+
 - Výstupní napětí pro $n$-bitové číslo $D = \sum_{i=0}^{n-1} b_i \cdot 2^i$:
 
 $$U_{\text{výst}} = -U_{\text{ref}} \cdot R_{\text{zp}} \left( \frac{b_{n-1}}{R} + \frac{b_{n-2}}{2R} + \frac{b_{n-3}}{4R} + \dots + \frac{b_0}{2^{n-1}R} \right)$$
@@ -92,6 +142,23 @@ $$U_{\text{výst}} = -U_{\text{ref}} \cdot R_{\text{zp}} \left( \frac{b_{n-1}}{R
 #### 3. D/A převodník s odporovou sítí R–2R (příčkový)
 - Odstraňuje hlavní nevýhodu váhového převodníku tím, že využívá **pouze dvě hodnoty odporů – $R$ a $2R$** zapojené do opakující se příčkové (žebříčkové) sítě.
 - V každém uzlu příčky se proud díky shodné vstupní impedanci větví vždy dělí přesně na polovinu ($I/2, I/4, I/8, \dots$), čímž automaticky vznikají binární váhy bitů.
+
+```text
+  4bitový příčkový D/A převodník R–2R:
+
+                                                                    +-----[ R_zp ]-----+
+                                                                    |                  |
+  GND---[ 2R ]----+-----[ R ]-----+-----[ R ]-----+-----[ R ]-------+------|\          |
+                  |               |               |               |        |-\         |
+                [2R]            [2R]            [2R]            [2R]       |  >--------+--o U_výst
+                  |               |               |               |    +---|+/
+                o/ o            o/ o            o/ o            o/ o   |   |/
+                |  |            |  |            |  |            |  |  GND
+               D_0             D_1             D_2             D_3
+              (LSB)                                           (MSB)
+
+  (přepínače D_0..D_3 přepínají příslušnou větev 2R mezi U_ref pro log. 1 a GND pro log. 0)
+```
 - **Výhody oproti váhovému převodníku:**
   - Pouze dvě hodnoty odporů ($R$ a $2R$) – snadná výroba s extrémní přesností poměru na integrovaném čipu (rezistor $2R$ lze složit ze dvou shodných rezistorů $R$ v sérii).
   - Shodné teplotní závislosti všech rezistorů.

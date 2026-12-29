@@ -1,5 +1,7 @@
 # 23. Elektronický generátor nesinusových kmitů
 
+> **Téma:** Generátory obdélníkového, pilového a trojúhelníkového napětí, tvarovače, integrátory a funkční generátory nesinusových průběhů.
+
 Generátory nesinusových kmitů vytvářejí periodické signály jiného než harmonického tvaru – nejčastěji **obdélníkové (impulsní)**, **pilové** a **trojúhelníkové**. Na rozdíl od harmonických oscilátorů nevyužívají rezonanční LC obvod, ale periodické **nabíjení a vybíjení kondenzátoru** (případně cívky) ve spojení se spínacím prvkem (tranzistor, operační zesilovač, doutnavka, UJT, časovač NE555). Proto se často nazývají **relaxační oscilátory**.
 
 ---

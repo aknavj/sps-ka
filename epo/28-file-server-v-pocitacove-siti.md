@@ -1,5 +1,7 @@
 # 28. File server v počítačové síti – úloha serveru v síti, typy serverů
 
+> **Téma:** Úloha serveru v počítačové síti, specifika serverového hardwaru (ECC, RAID, redundantní napájení), funkce souborového serveru (file server) a přehled dalších typů síťových serverů.
+
 ## 1. Úloha serveru v počítačové síti
 
 **Server** je výkonný počítač (případně specializovaný programový systém běžící na tomto počítači), který tvoří logické centrum počítačové sítě architektury klient–server. Jeho úkolem je **nepřetržitě poskytovat síťové služby, sdílené zdroje a centrální řízení** připojeným pracovním stanicím (klientům).

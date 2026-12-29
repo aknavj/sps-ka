@@ -23,7 +23,7 @@ $$s = \frac{n_s - n}{n_s} \qquad (\text{často v procentech: } s\,\% = \frac{n_s
 ### 1. Měření odporu vinutí
 
 - Měří se **stejnosměrným proudem** (vyloučí se indukčnost vinutí) mezi všemi dvojicemi svorek statoru ($U\text{--}V$, $V\text{--}W$, $W\text{--}U$) a u kroužkových motorů i mezi kroužky rotoru.
-- Poznámka z výuky uvádí, že se pro měření odporu statorového vinutí (zejména u výkonnějších motorů s velmi malým odporem) **nepoužívají běžné Wheatstonovy můstky**, ale **V–A metoda** (zapojení voltmetru přímo na svorky vinutí pro měření malých odporů, příp. Thomsonův můstek či mikroohmmetr):
+- Pro měření odporu statorového vinutí (zejména u výkonnějších motorů s velmi malým odporem) se **nepoužívají běžné Wheatstonovy můstky**, ale **V–A metoda** (zapojení voltmetru přímo na svorky vinutí pro měření malých odporů, příp. Thomsonův můstek či mikroohmmetr):
 
 ```text
    + o----( A )----+----[ Vinutí R_x ]----+----o -
@@ -130,16 +130,10 @@ Následující graf shrnuje jak průběh krouticího momentu $M$, tak průběh s
 
 ---
 
-## Zatěžovací zkouška, účinnost a Heylandův diagram (doplnění učiva ELM)
+## Zatěžovací zkouška, účinnost a Heylandův diagram
 
 - **Zatěžovací zkouška:** Motor zatěžujeme brzdou (dynamometrem) od chodu naprázdno až po $1{,}25\,P_N$ a měříme $U_1, I_1, P_1, n, M$. Sestrojují se provozní charakteristiky $I_1, n, \cos\varphi, \eta = f(P_2)$.
 - **Určení účinnosti $\eta$:**
   - *Přímou metodou:* $\eta = \frac{P_2}{P_1} = \frac{M \cdot \omega}{P_1}$.
   - *Nepřímou (ztrátovou) metodou:* $\eta = \frac{P_1 - \sum \Delta P}{P_1}$, kde $\sum \Delta P = \Delta P_{\text{Fe}} + \Delta P_{\text{mech}} + \Delta P_{\text{Cu1}} + \Delta P_{\text{Cu2}} + \Delta P_{\text{dod}}$.
 - **Heylandův (kruhový) diagram:** Grafická metoda, která umožňuje pouze ze **dvou levných zkoušek (naprázdno a nakrátko)** a změřeného $R_1$ sestrojit kružnici statorového proudu $\underline{I}_1$ a z ní odečíst všechny provozní veličiny motoru ($P_1, P_2, M, s, \cos\varphi, \eta$) v celém rozsahu zatížení bez nutnosti motor mechanicky brzdit!
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/29-sken-01.jpg)

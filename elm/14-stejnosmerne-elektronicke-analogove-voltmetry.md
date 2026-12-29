@@ -28,7 +28,7 @@ flowchart LR
 
 ## 2. Jednotranzistorový (nesymetrický) ss voltmetr s kompenzací
 
-Nejjednodušší zapojení elektronického ss voltmetru používá jediný tranzistor v zapojení se společným emitorem (na skenu PNP tranzistor). Protože při nulovém vstupním napětí ($U_x = 0$) teče kolektorem tranzistoru klidový pracovní proud $I_{C0}$, ručkové měřidlo by ukazovalo nenulovou výchylku. Tento klidový proud se musí potlačit **kompenzační větví** s pomocným zdrojem a nastavitelným rezistorem $R_{\text{komp.}}$, která do měřidla dodává stejně velký proud opačného směru.
+Nejjednodušší zapojení elektronického ss voltmetru používá jediný tranzistor v zapojení se společným emitorem (např. PNP tranzistor). Protože při nulovém vstupním napětí ($U_x = 0$) teče kolektorem tranzistoru klidový pracovní proud $I_{C0}$, ručkové měřidlo by ukazovalo nenulovou výchylku. Tento klidový proud se musí potlačit **kompenzační větví** s pomocným zdrojem a nastavitelným rezistorem $R_{\text{komp.}}$, která do měřidla dodává stejně velký proud opačného směru.
 
 ```text
   (-) o───[ R_v1 ]───┬───[ R_v2 ]───┐     ┌─────────────┬───────┐
@@ -89,7 +89,7 @@ Nedostatky jednoduchého zapojení výrazně potlačuje **symetrické můstkové
 
 ---
 
-## 4. Doplnění: Další konstrukce ss elektronických voltmetrů
+## 4. Další konstrukce ss elektronických voltmetrů
 
 ### Voltmetry s operačními zesilovači a vstupními FET
 
@@ -120,9 +120,3 @@ flowchart LR
 
 - **Vstupní odporový dělič:** rozšiřuje rozsahy směrem nahoru (např. do $1000\text{ V}$) při zachování **konstantního vstupního odporu** (obvykle $10\,\text{M}\Omega$) na všech rozsazích. Nízké rozsahy (mV) se obvykle přepínají změnou zesílení (zpětné vazby) zesilovače.
 - **Elektrometry:** speciální ss elektronické voltmetry s extrémně vysokým vstupním odporem ($10^{12}\text{–}10^{15}\,\Omega$, vstupní elektrometrická elektronka nebo MOSFET s ochrannou stínicí smyčkou *guard*), které umožňují měřit napětí zdrojů s obrovským vnitřním odporem, elektrický náboj a proudy až řádu femtoampérů ($\text{fA}$).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Stejnosměrné elektronické analogové voltmetry](obrazky/14-sken-01.jpg)

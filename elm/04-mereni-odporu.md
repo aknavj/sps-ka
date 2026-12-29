@@ -24,6 +24,15 @@ Využívá Ohmův zákon $R_x = \dfrac{U_x}{I_x}$ při stejnosměrném napájen�
 
 Dvě základní zapojení podle porovnání $R_x$ s mezním odporem $R_m = \sqrt{R_A \cdot R_V}$ (podrobné korekční vzorce viz otázka č. 3):
 
+```text
+  V před A (větší odpory, R_x > R_m):       V za A (menší odpory, R_x < R_m):
+  +-------+---( A )---+                     +---( A )---+-------+
+  |       |           |                     |           |       |
+[ = ]   ( V )       [R_x]                 [ = ]       ( V )   [R_x]
+  |       |           |                     |           |       |
+  +-------+-----------+                     +-----------+-------+
+```
+
 1. **Voltmetr před ampérmetrem** (pro větší odpory, $R_x > R_m$):
    $$R_x = \frac{U_V}{I_A} - R_A$$
 2. **Voltmetr za ampérmetrem** (pro menší odpory, $R_x < R_m$):
@@ -82,7 +91,7 @@ $$R_x = R_2 \cdot \frac{R_3}{R_4}$$
 
 V praxi bývá poměr $R_3 / R_4$ přepínatelný v dekádách ($0{,}001; 0{,}01; 0{,}1; 1; 10; 100; 1000$) a $R_2$ je přesná odporová dekáda. Dosahuje se přesnosti $0{,}01\text{–}0{,}1\,\%$ v rozsahu cca $1\,\Omega$ až $1\,\text{M}\Omega$.
 
-### Thomsonův (Kelvinův) dvojitý můstek *(doplnění pro malé odpory)*
+### Thomsonův (Kelvinův) dvojitý můstek (pro malé odpory)
 
 Pro přesné měření **malých odporů** ($10^{-6}\,\Omega$ až $1\,\Omega$) se používá **Thomsonův můstek**, který má oproti Wheatstoneovu můstku přídavnou dvojici pomocných poměrných odporů $R_3', R_4'$ překlenující spojovací přívod $r_s$ mezi $R_x$ a normálem $R_N$. Při splnění podmínky $\dfrac{R_3}{R_4} = \dfrac{R_3'}{R_4'}$ se odpor přívodu $r_s$ zcela vyruší a platí:
 
@@ -111,7 +120,7 @@ Protože oběma odpory protéká tentýž proud, platí:
 
 $$\frac{R_x}{R_N} = \frac{U_x}{U_N} \qquad \Longrightarrow \qquad R_x = R_N \cdot \frac{U_x}{U_N}$$
 
-Chyba metody způsobená konečným odporem voltmetru $R_V$ (podle poznámek pro $R_x \approx R_N$):
+Chyba metody způsobená konečným odporem voltmetru $R_V$ (pro $R_x \approx R_N$):
 
 $$\delta_m \approx \frac{R_N - R_x}{R_N + R_V}$$
 
@@ -173,7 +182,7 @@ $$\frac{R_x}{R_V} = \frac{U_1 - U_2}{U_2} \qquad \Longrightarrow \qquad R_x = R_
 
 ---
 
-## 5. Ohmmetry a měření izolačních odporů *(doplnění)*
+## 5. Ohmmetry a měření izolačních odporů
 
 ### Analogové a digitální ohmmetry
 
@@ -191,9 +200,3 @@ $$\frac{R_x}{R_V} = \frac{U_1 - U_2}{U_2} \qquad \Longrightarrow \qquad R_x = R_
 ### Měření odporu uzemnění
 
 Odpor zemniče $R_Z$ (typicky jednotky $\Omega$) nelze měřit stejnosměrným proudem (polarizace a bludné proudy v půdě). Používá se **střídavý proud** (odlišného kmitočtu od $50\,\text{Hz}$, např. $80\text{–}130\,\text{Hz}$) a **tříbodová metoda** (měřený zemnič + proudová sonda + napěťová sonda v dostatečné vzdálenosti, typicky $20\text{–}40\,\text{m}$).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/04-sken-01.jpg)

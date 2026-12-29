@@ -1,5 +1,7 @@
 # 34. Programovatelný automat PLC
 
+> **Téma:** Princip, hardwarová struktura a konstrukční typy programovatelných automatů (PLC), pracovní cyklus (Scan Cycle) a Watchdog, programovací jazyky normy IEC 61131-3 a průmyslové sběrnice.
+
 ## 1. Princip a význam PLC
 
 **PLC** (*Programmable Logic Controller* – programovatelný logický automat) je specializovaný, průmyslově odolný, uživatelsky programovatelný **řídicí počítač orientovaný na řízení technologických procesů v reálném čase**. Slouží ke sběru signálů ze snímačů a tlačítek, jejich vyhodnocení podle uloženého uživatelského programu a k řízení akčních členů (stykačů, motorů, ventilů, topných těles, signalizace).

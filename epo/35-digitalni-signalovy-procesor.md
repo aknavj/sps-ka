@@ -1,5 +1,7 @@
 # 35. Digitální signálový procesor (DSP)
 
+> **Téma:** Charakteristika a řetězec zpracování signálu v DSP, Harvardská architektura a jednotka MAC, dělení na DSP s pevnou a pohyblivou řádovou čárkou, klíčové algoritmy (FIR/IIR, FFT) a použití.
+
 ## 1. Charakteristika a důvody vzniku DSP
 
 **DSP** (*Digital Signal Processor* – digitální signálový procesor) je specializovaný mikroprocesor, jehož vnitřní architektura a instrukční sada jsou hardwarově optimalizovány pro **rychlé, deterministické zpracování digitálních signálů v reálném čase**. Hlavním požadavkem na DSP je plynulé zpracování velkého toku dat „protékajících“ procesorem při vysokém podílu matematických operací (zejména násobení a sčítání).

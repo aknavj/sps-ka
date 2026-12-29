@@ -70,7 +70,7 @@ $$
 m_{\text{AM}} = \frac{B - A}{B + A} \cdot 100\,\%
 $$
 
-#### Diagnostika závad ze tvaru lichoběžníku (doplnění)
+#### Diagnostika závad ze tvaru lichoběžníku
 
 | Zobrazený tvar v režimu X–Y | Význam / stav modulátoru |
 | :--- | :--- |
@@ -82,7 +82,7 @@ $$
 
 ### 3. Měření fázového posunu / fázové modulace elipsou (Lissajousova metoda)
 
-V původních ručních poznámkách je pod označením `FM` nakreslena **Lissajousova elipsa** v režimu `X–Y` (vzniká přivedením dvou harmonických signálů stejného kmitočtu fázově posunutých o úhel $\varphi$):
+Při přivedení dvou harmonických signálů stejného kmitočtu fázově posunutých o úhel $\varphi$ na vstupy `X` a `Y` osciloskopu vzniká **Lissajousova elipsa**:
 
 ```text
                y ▲
@@ -104,7 +104,7 @@ $$
 $$
 
 > [!IMPORTANT]
-> **Odborné upřesnění k ručním poznámkám:** Vzorec $\arcsin\frac{Y}{Y_{\max}} = \arcsin\frac{X}{X_{\max}}$ udává přesně **fázový posun $\varphi$** (případně maximální fázový zdvih $\Delta\varphi$ u fázové modulace **PM** porovnáním modulovaného signálu s nemodulovanou nosnou). U **kmitočtové modulace (FM)** se okamžitý kmitočet neustále mění, takže stabilní elipsa nevzniká; kmitočtový zdvih $\Delta f$ u FM se proto osciloskopicky měří až **za kalibrovaným FM demodulátorem (diskriminátorem)** nebo pomocí **spektrálního analyzátoru (metodou Besselových nul)**.
+> **Rozdíl mezi PM a FM:** Vzorec $\arcsin\frac{Y}{Y_{\max}} = \arcsin\frac{X}{X_{\max}}$ udává přesně **fázový posun $\varphi$** (případně maximální fázový zdvih $\Delta\varphi$ u fázové modulace **PM** porovnáním modulovaného signálu s nemodulovanou nosnou). U **kmitočtové modulace (FM)** se okamžitý kmitočet neustále mění, takže stabilní elipsa nevzniká; kmitočtový zdvih $\Delta f$ u FM se proto osciloskopicky měří až **za kalibrovaným FM demodulátorem (diskriminátorem)** nebo pomocí **spektrálního analyzátoru (metodou Besselových nul)**.
 
 ---
 
@@ -112,7 +112,7 @@ $$
 
 Pro přímé, rychlé a přesné provozní měření hloubky AM modulace a kmitočtového zdvihu FM se používají speciální **výchylkové přístroje** – měřiče hloubky modulace a měřiče kmitočtového zdvihu (**deviometry**).
 
-### Společný postup a rozdíly mezi AM a FM (podle poznámek)
+### Společný postup a rozdíly mezi AM a FM
 
 1. Vstupní VF signály se nejprve **zdemodulují** (AM v lineárním obálkovém demodulátoru; FM v kmitočtovém diskriminátoru po předchozím omezení amplitudy).
 2. Zdemodulovaný signál se **rozdělí na nosnou (stejnosměrnou) a modulační (střídavou NF) složku**.
@@ -138,7 +138,7 @@ flowchart LR
 
 ---
 
-## 4. Doplnění: Přesná kalibrace FM zdvihu – metoda Besselových nul
+## 4. Přesná kalibrace FM zdvihu – metoda Besselových nul
 
 Nejpřesnější laboratorní metodou pro určení kmitočtového zdvihu $\Delta f$ (a kalibraci FM deviometrů) je **spektrální metoda Besselových nul**:
 
@@ -153,9 +153,3 @@ Nejpřesnější laboratorní metodou pro určení kmitočtového zdvihu $\Delta
 | **3. nula** | $\beta_3 = 8{,}654$ | $\Delta f = 8{,}654 \cdot f_m$ |
 
 *(Příklad: Chceme-li přesně nastavit zdvih $\Delta f = 75\text{ kHz}$ u VKV FM rozhlasu, zvolíme modulační tón $f_m = \frac{75\text{ kHz}}{2{,}405} \approx 31{,}185\text{ kHz}$ a zvyšujeme modulační napětí od nuly až do prvního úplného vymizení nosné.)*
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Měření modulace signálu](obrazky/20-sken-01.jpg)

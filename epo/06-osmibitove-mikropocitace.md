@@ -1,5 +1,7 @@
 # 6. Osmibitové mikropočítače
 
+> **Téma:** Struktura osmibitových mikropočítačů, výrobní technologie, vnitřní bloky 8bitového mikroprocesoru (ALU, registry, řadič, instrukční cyklus) a přehled klasických architektur (8080, Z80, 8051).
+
 ## 1. Základní pojmy
 
 - **Mikroprocesor ($\mu\text{P}$, CPU)** – je programovatelný synchronně pracující sekvenční logický obvod realizovaný jako integrovaný obvod na jediném čipu. Je řídicím a výpočetním obvodem mikropočítače, který zpracovává vstupní data na základě uloženého programu.

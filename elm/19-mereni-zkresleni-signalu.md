@@ -64,7 +64,7 @@ $$
 
 kde $U_{1\text{ef}}$ je efektivní hodnota základní harmonické ($f_1$) a $U_{2\text{ef}}, U_{3\text{ef}}, \dots$ jsou efektivní hodnoty 2., 3. a dalších vyšších harmonických. *(Pro malá zkreslení $d_h < 10\,\%$ dávají oba vzorce prakticky shodný výsledek.)*
 
-### Metody měření harmonického zkreslení (doplnění)
+### Metody měření harmonického zkreslení
 
 1. **Metoda potlačení základní harmonické (měřič zkreslení / distortiometr):**
    - Na vstup měřeného objektu se přivede mimořádně čistý sinusový signál ($d_h < 0{,}01\,\%$).
@@ -111,23 +111,29 @@ $$
 
 *(Součin $\sqrt{2}\cdot U_{RZ}$ převádí efektivní hodnotu střídavé obálky na její amplitudu, čímž dostáváme přímo poměr amplitudy modulační složky ku stejnosměrné složce $U_{SS}$.)*
 
-### Osciloskopické a rozdílové vyjádření (CCIF / poznámka ze skenu)
+### Osciloskopické a rozdílové vyjádření (CCIF)
 
-Pokud pozorujeme výstupní signál za horní propustí osciloskopem, vidíme vysoký kmitočet $f_2$ s proměnlivou obálkou, jejíž rozkmit (zvlnění) je označen $U_3$. V původních ručních poznámkách je vedle nákresu zvlněné obálky uveden pro složky $U_1'$ a $U_2'$ na výstupu měřeného objektu vztah:
+Pokud pozorujeme výstupní signál za horní propustí osciloskopem, vidíme vysoký kmitočet $f_2$ s proměnlivou obálkou, jejíž rozkmit (zvlnění) je označen $U_3$:
+
+```text
+           .-.           .-.           <-- horní obálka (zvlnění U_3)
+      ..--'   '--.. ..--'   '--..
+     | | | | | | | | | | | | | | |     <-- vysokofrekvenční nosná f_2
+     | | | | | | | | | | | | | | |         amplitudově modulovaná f_1
+      ''--.___.--'' ''--.___.--''
+           '-'           '-'           <-- dolní obálka
+```
+
+Pro přímé odečtení z AM obálky na osciloskopu platí:
 
 $$
-d_i = \frac{U_3}{4\,(U_2' + U_1')} \cdot 100\,\% \qquad \text{(resp. při metodě CCIF: } d_i = \frac{U_{f_2 - f_1}}{U_1' + U_2'} \cdot 100\,\%\text{)}
+d_i = \frac{U_{\max} - U_{\min}}{U_{\max} + U_{\min}} \cdot 100\,\%
 $$
 
 > [!NOTE]
-> U **rozdílové metody CCIF (ITU-R)** se na vstup přivádějí dva blízké vysoké kmitočty stejné amplitudy (např. $f_1 = 19\text{ kHz}$ a $f_2 = 20\text{ kHz}$) a měří se vzniklý nízkofrekvenční rozdílový kmitočet $f_3 = f_2 - f_1 = 1\text{ kHz}$ s napětím $U_3$, přičemž $d_i = \frac{U_3}{U_1' + U_2'} \cdot 100\,\%$. Pro přímé odečtení z AM obálky na osciloskopu platí $d_i = \frac{U_{\max} - U_{\min}}{U_{\max} + U_{\min}} \cdot 100\,\%$.
+> U **rozdílové metody CCIF (ITU-R)** se na vstup přivádějí dva blízké vysoké kmitočty stejné amplitudy (např. $f_1 = 19\text{ kHz}$ a $f_2 = 20\text{ kHz}$) a měří se vzniklý nízkofrekvenční rozdílový kmitočet $f_3 = f_2 - f_1 = 1\text{ kHz}$ s napětím $U_3$. Pro složky $U_1'$ a $U_2'$ na výstupu měřeného objektu platí:
+> $$d_i = \frac{U_3}{U_1' + U_2'} \cdot 100\,\%$$
 
-### Přechodové intermodulační zkreslení (TIM) *(doplnění)*
+### Přechodové intermodulační zkreslení (TIM)
 
 V zesilovačích s hlubokou zápornou zpětnou vazbou a omezenou rychlostí přeběhu (*slew rate*) může při rychlých změnách signálu (impulzech) dojít k dočasnému přetížení vstupního stupně před příchodem zpětnovazebního signálu. Tento dynamický jev se nazývá **přechodové intermodulační zkreslení (TIM)** a měří se kombinací obdélníkového signálu (filtrovaného dolní propustí) a vysokofrekvenčního sinusu.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Měření zkreslení signálů](obrazky/19-sken-01.jpg)

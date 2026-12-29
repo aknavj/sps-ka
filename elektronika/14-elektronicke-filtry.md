@@ -1,5 +1,7 @@
 # 14. Elektronické filtry
 
+> **Téma:** Rozdělení elektronických filtrů (DP, HP, PP, PZ), kmitočtové charakteristiky a řád filtru, pasivní RC/RL/LC filtry, aktivní filtry s OZ, vyhlazovací filtry za usměrňovačem, činitel zvlnění a filtrace.
+
 Při přenosu a zpracování signálů se často požaduje oddělení signálů v jedné kmitočtové oblasti od signálů v jiné kmitočtové oblasti (např. oddělení vysokofrekvenčního a nízkofrekvenčního signálu nebo potlačení síťového zvlnění za usměrňovačem). K tomuto účelu slouží **elektronické filtry**.
 
 Elektronický filtr je **čtyřpól (dvojbran)**, který v určité kmitočtové oblasti (tzv. **propustném pásmu**) přenáší signál s malým útlumem, zatímco mimo tuto oblast (tzv. **nepropustném / závěrném pásmu**) signál výrazně tlumí.

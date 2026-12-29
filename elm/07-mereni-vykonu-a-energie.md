@@ -75,7 +75,6 @@ Stejně jako u Ohmovy metody existují **dvě základní zapojení wattmetru** p
 - **Korekce vlastních spotřeb:**
   - Proudová cívka měří přesný proud spotřebiče $I_S = I_A$, ale napěťová cívka snímá napětí zdroje $U_S + U_{PC} + U_A$. Skutečný výkon spotřebiče $P_S$:
     $$P_S = P_W - I^2 \cdot (R_{PC} + R_A)$$
-    *(Pozn.: V rukopisu je $R_{PC}$ označeno jako $R_{CA}$ – odpor proudové cívky.)*
   - Výkon dodávaný zdrojem $P_Z$ (při připojeném V-metru i NC před proudovou cívkou):
     $$P_Z = P_W + \frac{U_V^2}{R_V \parallel R_{NC}} = P_W + U_V^2 \left(\frac{1}{R_V} + \frac{1}{R_{NC}}\right)$$
 
@@ -88,11 +87,19 @@ Stejně jako u Ohmovy metody existují **dvě základní zapojení wattmetru** p
 - **Volba zapojení podle impedance spotřebiče:**
   - **Malá impedance spotřebiče** ($Z_S < \sqrt{R_A R_V}$): voltmetr přímo na spotřebiči (`A` před `V`),
   - **Velká impedance spotřebiče** ($Z_S > \sqrt{R_A R_V}$): ampérmetr přímo v sérii se spotřebičem (`V` před `A`).
-  *(Pozn.: Na původním ručním skenu dole jsou popisky „velká impedance“ a „malá impedance“ u dvou dolních nákresů V/A metody omylem prohozené oproti správnému pravidlu i oproti zapojením wattmetru výše.)*
+
+```text
+  Malá impedance spotřebiče (A před V):     Velká impedance spotřebiče (V před A):
+  o---( A )---+-------+                     o-------+---( A )---+
+              |       |                             |           |
+  U_Z       ( V )   [ S ]   S = U · I       U_Z   ( V )       [ S ]
+              |       |                             |           |
+  o-----------+-------+                     o-------+-----------+
+```
 
 ---
 
-## 3. Měření výkonu v trojfázových soustavách *(doplnění)*
+## 3. Měření výkonu v trojfázových soustavách
 
 1. **Souměrná zátěž (libovolné zapojení Y nebo $\Delta$):** stačí **1 wattmetr** zapojený v jedné fázi (při nedostupném nulovém vodiči se vytvoří umělý nulový bod třemi stejnými rezistory):
    $$P = 3 \cdot P_1$$
@@ -110,7 +117,7 @@ Stejně jako u Ohmovy metody existují **dvě základní zapojení wattmetru** p
 
 ## 4. Měření elektrické energie (elektroměry)
 
-Elektroměr integruje činný výkon v čase a měří tak **činnou elektrickou energii (práci)** v $\text{kWh}$ (existují i elektroměry jalové energie v $\text{kvarh}$). *(Pozn.: V rukopisu u hesla „elektroměr“ stojí zkráceně „měří činný výkon“ – přesněji jeho otáčky odpovídají činnému výkonu a počítadlo integruje činnou energii.)*
+Elektroměr integruje činný výkon v čase a měří tak **činnou elektrickou energii (práci)** v $\text{kWh}$ (existují i elektroměry jalové energie v $\text{kvarh}$). Jeho okamžité otáčky jsou úměrné činnému výkonu a počítadlo integruje spotřebovanou energii.
 
 ### Indukční elektroměr (viz také otázka č. 2)
 
@@ -119,14 +126,8 @@ Elektroměr integruje činný výkon v čase a měří tak **činnou elektrickou
 - **Kontrola přesnosti elektroměru (cejchování):** změří se čas $t\,[\text{s}]$ potřebný pro $N$ otáček kotoučku při konstantním výkonu $P_W\,[\text{W}]$ měřeném přesným wattmetrem:
   $$P_e = \frac{3600 \cdot 1000 \cdot N}{C_e \cdot t} \quad [\text{W}], \qquad \delta = \frac{P_e - P_W}{P_W} \cdot 100\,\%$$
 
-### Elektronické (statické) elektroměry *(doplnění)*
+### Elektronické (statické) elektroměry
 
 - Nemají žádné pohyblivé části; proud se snímá bočníkem, MTP nebo Hallovou sondou, napětí odporovým děličem.
 - Okamžité hodnoty $u(t)$ a $i(t)$ se vzorkují v A/D převodníku a digitální signálový procesor vypočítává $P = \frac{1}{T}\int u(t)i(t)\,\mathrm{d}t$ a energii $W = \sum P \cdot \Delta t$.
 - Umožňují snadné **vícetarifní měření** (VT/NT), měření ve všech čtyřech kvadrantech (odběr i dodávka z FVE), vyšší přesnost a dálkový odečet (*smart metering*), přičemž konstanta se udává v **$\text{imp/kWh}$** (blikání LED).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/07-sken-01.jpg)

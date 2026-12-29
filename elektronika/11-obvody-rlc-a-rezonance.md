@@ -1,5 +1,7 @@
 # 11. Obvody RLC a rezonance
 
+> **Téma:** Sériový a paralelní rezonanční obvod RLC, Thomsonův vztah, fázorové diagramy, činitel jakosti Q, šířka pásma a kmitočtové charakteristiky.
+
 **Rezonanční obvod (RLC obvod)** vznikne spojením rezistoru s činným odporem $R$, cívky s indukčností $L$ a kondenzátoru s kapacitou $C$. Rezonance je zvláštní stav střídavého obvodu, který nastane při určité **rezonanční frekvenci** $f_r$ (značena také $f_0$), kdy se vzájemně vykompenzují reaktance (nebo susceptance) cívky a kondenzátoru. Celková impedance obvodu je v rezonanci ryze činná a fázový posun mezi celkovým napětím a celkovým proudem je nulový ($\varphi = 0^\circ$).
 
 Podle způsobu zapojení prvků rozlišujeme **sériový** a **paralelní** rezonanční obvod.

@@ -28,6 +28,17 @@ Na stínítku osciloskopu odečteme (v dílcích stupnice nebo přímo kurzory):
 - **$l_p$** – délku jedné celé periody $T$ (odpovídá $360^\circ$),
 - **$l_\varphi$** – vodorovnou vzdálenost mezi stejnojmennými průchody nulou obou signálů (např. vzestupné průchody nulou, kde je strmost největší a odečet nejpřesnější).
 
+```text
+      u ^      u_1        u_2
+        |    .---.      .---.
+        |   /    :\    /     \
+        +--/--+--:-\--/-------\------+---> t
+        | |<-l_φ->| \/         \    /
+        | |       | /\          '--'
+        | |       |   '--'
+        | |<-------- l_p --------->|
+```
+
 Z přímé úměry vyplývá:
 
 $$\frac{\varphi}{360^\circ} = \frac{l_\varphi}{l_p} \implies \varphi = 360^\circ \cdot \frac{l_\varphi}{l_p}$$
@@ -47,11 +58,17 @@ Nastavíme proměnnou časovou základnu tak, aby jedna perioda $l_p$ zabírala 
 Osciloskop přepneme do režimu **X–Y** (vypnutá časová základna). Referenční harmonický signál $u_1$ přivedeme na vodorovný vstup **X** a měřený signál $u_2$ (stejné frekvence) na svislý vstup **Y**. Oba signály mají společnou zem (pozor na uzemnění měřeného obvodu!).
 
 ```text
-   u_2 o---------[ Y ]
-                 [OSC]---[ X ]---------o u_1
-       o----+----[GND]----+------------o
-            |             |
-           GND           GND
+   Zapojení X–Y:                          Lissajousova elipsa na stínítku:
+
+   u_2 o---------[ Y ]                                y ^
+                 [OSC]---[ X ]---o u_1            y_m --+-------.
+       o----+----[GND]----+------o                      |     /   \
+            |             |                       y ----+----/     |
+           GND           GND                            |   |      |
+                                                 -------+---+------+---> x
+                                                        |   |  x  x_m
+                                                        |    \   /
+                                                        +-----'-'
 ```
 
 Na stínítku vznikne **Lissajousova elipsa** vystředěná do počátku souřadného systému $(0,0)$. Z rovnic $x(t) = x_m \sin(\omega t)$ a $y(t) = y_m \sin(\omega t + \varphi)$ plyne pro okamžik $t = 0$ (kdy $x = 0$), že $y(0) = y_m \sin\varphi$.
@@ -87,7 +104,7 @@ Funkce $\arcsin$ vrací hodnotu pouze z intervalu $\langle 0^\circ; 90^\circ \ra
 
 ---
 
-## Další metody měření fázového posuvu (doplnění učiva ELM)
+## Další metody měření fázového posuvu
 
 ### 1. Číslicové fázoměry
 
@@ -130,9 +147,3 @@ Ve třífázové souměrné soustavě platí $\cos\varphi = \frac{P}{\sqrt{3} \c
 Umožňuje změřit fázový posuv mezi dvěma napětími $U_1$ a $U_2$ (např. na dvou sériově zapojených prvcích) pomocí pouhých tří měření efektivního napětí: $U_1$, $U_2$ a jejich vektorového součtu $U$ (resp. rozdílu). Z kosinové věty pro fázorový trojúhelník platí:
 
 $$U^2 = U_1^2 + U_2^2 + 2 U_1 U_2 \cos\varphi \implies \cos\varphi = \frac{U^2 - U_1^2 - U_2^2}{2 U_1 U_2}$$
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/22-sken-01.jpg)

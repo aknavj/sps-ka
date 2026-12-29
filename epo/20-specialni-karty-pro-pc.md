@@ -1,5 +1,7 @@
 # 20. Speciální karty pro PC – zvuková karta, modem, TV a rozhlasová karta
 
+> **Téma:** Speciální rozšiřující karty pro PC – zvuková karta, modem (analogový, ISDN, xDSL, kabelový), TV/střihová a rozhlasová karta a přídavné řadiče rozhraní.
+
 Kromě grafických, síťových a diskových karet lze osobní počítač rozšiřovat o řadu speciálních karet (interních do slotů PCI / PCI Express, dříve ISA, případně v externím provedení přes USB či FireWire), které zajišťují zpracování multimédií, telekomunikaci nebo přidávají další rozhraní.
 
 ---

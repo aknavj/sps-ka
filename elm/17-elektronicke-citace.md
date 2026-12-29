@@ -72,7 +72,7 @@ $$
 
 ---
 
-## 3. Doplnění: Univerzální elektronický čítač a jeho blokové schéma
+## 3. Univerzální elektronický čítač a jeho blokové schéma
 
 Moderní univerzální čítače měří kmitočet, periodu, časové intervaly, šířku impulzů i poměr kmitočtů. Skládají se z následujících bloků:
 
@@ -128,9 +128,3 @@ flowchart LR
 
 - **Předdělič (*prescaler*):** rychlý vysokofrekvenční dělič (např. $\div 10$, $\div 64$, $\div 100$) předřazený před vstup čítače – umožňuje měřit kmitočty do jednotek až desítek GHz (za cenu delší doby měření pro stejné rozlišení).
 - **Heterodynní měnič:** směšování měřeného mikrovlnného signálu se známým násobkem krystalového normálu a čítání nižšího rozdílového kmitočtu.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Elektronické čítače](obrazky/17-sken-01.jpg)

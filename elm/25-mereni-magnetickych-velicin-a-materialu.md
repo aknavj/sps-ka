@@ -93,7 +93,7 @@ Označme citlivost zapisovače v ose X jako $k_x$ $[\text{V/cm}]$, v ose Y jako 
 
 ---
 
-## Další metody měření magnetických veličin a materiálů (doplnění učiva ELM)
+## Další metody měření magnetických veličin a materiálů
 
 ### 1. Měření magnetické indukce $B$ a magnetického toku $\Phi$
 
@@ -122,9 +122,3 @@ Pro normalizované zkoušení transformátorových a dynamových plechů se pou�
 - Celkové ztráty v železe se skládají ze dvou složek:
   $$\Delta P_{\text{Fe}} = \Delta P_h + \Delta P_v = k_h \cdot f \cdot B_m^2 + k_v \cdot f^2 \cdot d^2 \cdot B_m^2$$
   kde $\Delta P_h$ jsou **hysterezní ztráty** (úměrné $f$) a $\Delta P_v$ jsou **ztráty vířivými proudy** (úměrné $f^2$ a čtverci tloušťky plechu $d^2$). Měřením při dvou různých frekvencích lze obě složky oddělit. Výsledek se udává jako **měrné ztráty** ve $\text{W/kg}$ (např. $p_{1{,}5/50}$).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/25-sken-01.jpg)

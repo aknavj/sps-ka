@@ -1,5 +1,7 @@
 # 24. Elektronický klopný obvod
 
+> **Téma:** Princip, tranzistorová zapojení, časové průběhy a použití základních elektronických klopných obvodů – astabilního (AKO), monostabilního (MKO), bistabilního (BKO) a Schmittova (SKO).
+
 ## 1. Základní charakteristika a rozdělení
 
 **Elektronický klopný obvod** je spínací obvod s kladnou zpětnou vazbou, jehož výstupní napětí se skokově (lavinovitě) překlápí mezi dvěma definovanými logickými úrovněmi (**log. 0** a **log. 1**).
@@ -50,7 +52,7 @@ Monostabilní klopný obvod (univibrátor) má **jeden trvalý (stabilní) stav*
 ![Tranzistorové schéma monostabilního klopného obvodu (MKO)](obrazky/24-obr-02.png)
 
 **Princip činnosti (tranzistorové zapojení):**
-- V klidovém (stabilním) stavu je přes rezistor $R_{B1}$ otevřen tranzistor $T_1$ (na bázi má $+0{,}7\text{ V}$, na kolektoru $0\text{ V}$). Toto nulové napětí nestačí přes $R_{B2}$ k otevření tranzistoru $T_2$ – ten zůstává zavřený a na kolektoru má napětí $+5\text{ V}$. *(Pozn.: označení $T_1/T_2$ je symetrické – v původním popisu je klidově otevřen $T_2$ přes $R_{B2}$ s $0\text{ V}$ na kolektoru a zavřen $T_1$ s $+5\text{ V}$ na kolektoru; oba popisy vyjadřují tentýž princip jedné odporové a jedné kapacitní vazby.)*
+- V klidovém (stabilním) stavu je přes rezistor $R_{B1}$ otevřen tranzistor $T_1$ (na bázi má $+0{,}7\text{ V}$, na kolektoru $0\text{ V}$). Toto nulové napětí nestačí přes $R_{B2}$ k otevření tranzistoru $T_2$ – ten zůstává zavřený a na kolektoru má napětí $+5\text{ V}$. *(Označení $T_1/T_2$ je zrcadlově symetrické – klidově otevřený je vždy tranzistor napájený bázovým rezistorem přímo na $+U_{CC}$ přes kapacitní vazbu, zatímco druhý má odporovou vazbu.)*
 - Kondenzátor $C_1$ (resp. $C$) se v klidovém stavu nabije přibližně na napětí $U_{CC} - U_{BE} = 5 - 0{,}7 = 4{,}3\text{ V}$. Tento stav je stabilní.
 - Přivedením kladného spouštěcího impulsu (přes vazební kondenzátor $C_K$) na bázi zavřeného tranzistoru se tento tranzistor dočasně otevře, na jeho kolektoru klesne napětí na $0\text{ V}$ a nabitý kondenzátor $C_1$ přenese záporné napětí na bázi dříve otevřeného tranzistoru, který se uzavře.
 - Kondenzátor se začne přebíjet přes bázový rezistor k $+5\text{ V}$. Po dosažení napětí $+0{,}7\text{ V}$ se uzavřený tranzistor opět otevře a obvod se lavinovitě vrátí do původního stabilního stavu.

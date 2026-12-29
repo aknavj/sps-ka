@@ -28,9 +28,6 @@ Elektronické měřicí generátory slouží jako přesné a definované zdroje 
 | **Vysoké frekvence (VF)** | $10^4\text{ až }10^7\text{ Hz}$ *(resp. až $10^9\text{ Hz}$)* | Radiotechnika, VF obvody, přijímače, vysílače |
 | **Velmi vysoké a mikrovlnné frekvence (VVF)** | $> 10^8\text{ až }10^{11}\text{ Hz}$ | Telekomunikace, radarová technika, vysokorychlostní spoje |
 
-> [!NOTE]
-> V ručně psaných poznámkách je u nízkých frekvencí drobný přepis `$10^1 \div 105$` (chybějící horní index) – správně jde o rozsah $10^1\text{ až }10^5\text{ Hz}$ (tj. $10\text{ Hz}$ až $100\text{ kHz}$).
-
 ### Obecné požadavky na měřicí generátory
 
 - **Vysoká kmitočtová stabilita**, stálost a přesnost nastaveného kmitočtu (malý teplotní a časový drift).
@@ -141,15 +138,9 @@ flowchart LR
 - **Zesilovač (`Z₁`)** signál zesílí, čímž se zvýší strmost náběžné a sestupné hrany.
 - Druhý **omezovač (`OMEZ`)** a výstupní **zesilovač (`Z₂`)** (případně Schmittův klopný obvod) tvar dále zostří na obdélníkový průběh s krátkou dobou náběhu a doběhu.
 
-### Funkční, impulzové a šumové generátory (doplnění)
+### Funkční, impulzové a šumové generátory
 
 - **Funkční generátory:** současně poskytují trojúhelníkový, obdélníkový a sinusový signál. Základem je zpětnovazební smyčka tvořená **integrátorem** (vyrábí lineární trojúhelník) a **Schmittovým klopným obvodem** (překlápí polaritu integrátoru a dává obdélník). Sinusový průběh se z trojúhelníku získává nelineárním (diodovým) tvarovačem.
 - **Impulzové generátory:** dovolují nezávisle nastavovat opakovací kmitočet, šířku impulzu (střídu), dobu náběhu/doběhu, amplitudu, stejnosměrný posun (offset) i zpoždění oproti synchronizačnímu impulzu.
 - **Generátory šumového napětí:** produkují náhodný signál s definovaným spektrálním rozložením (**bílý šum** má konstantní výkonovou spektrální hustotu na všech kmitočtech; **růžový šum** má pokles $3\text{ dB/oktávu}$). Jako fyzikální zdroj slouží lavinový šum Zenerovy diody, tepelný šum rezistoru nebo digitální generátor pseudonáhodné sekvence (PRBS).
 - **Moderní syntéza kmitočtu (PLL a DDS):** dnešní laboratorní generátory využívají buď **fázový závěs (PLL)** s krystalovou referencí, nebo **přímou digitální syntézu (DDS)** – v paměti je uložena tabulka hodnot libovolného průběhu (sinus, obdélník i uživatelské tvary u tzv. **arbitrárních generátorů – AWG**), které se cyklicky posílají na rychlý D/A převodník s krystalovou přesností.
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Elektronické generátory signálů](obrazky/13-sken-01.jpg)

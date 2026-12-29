@@ -1,5 +1,7 @@
 # 15. Stabilizátory
 
+> **Téma:** Základní parametry napěťových stabilizátorů, parametrický stabilizátor se Zenerovou diodou, zpětnovazební lineární stabilizátory s tranzistory a OZ, integrované stabilizátory (78xx/LM317) a spínané stabilizátory.
+
 **Stabilizátor** je elektronický obvod, který udržuje konstantní výstupní napětí (napěťový stabilizátor) nebo proud (proudový stabilizátor) na zátěži i při kolísání vstupního napětí zdroje, při změnách zatěžovacího proudu (velikosti zátěže) a při změnách okolní teploty.
 
 Kromě stabilizační funkce každý napěťový stabilizátor zároveň výrazně potlačuje střídavou složku vstupního napětí (zvlnění za usměrňovačem), a pracuje tak současně jako velmi účinný **aktivní filtr**.

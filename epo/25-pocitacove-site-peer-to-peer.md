@@ -1,5 +1,7 @@
 # 25. Počítačové sítě typu Peer-to-Peer – princip malých sítí, software
 
+> **Téma:** Princip rovnocenných sítí Peer-to-Peer (P2P), malé lokální sítě a pracovní skupiny, distribuované P2P sítě na internetu, software pro P2P a srovnání s architekturou Klient–Server.
+
 ## 1. Základní princip architektury Peer-to-Peer (P2P)
 
 **Peer-to-Peer** (zkratka **P2P**, česky *rovný s rovným*, někdy též *klient–klient*) je architektura počítačových sítí, ve které spolu jednotlivé uzly (počítače, pracovní stanice) komunikují **přímo mezi sebou** bez nutnosti centrálního dedikovaného serveru. Každý připojený počítač je rovnocenný – může současně vystupovat jako **klient** (využívá zdroje jiných počítačů) i jako **nededikovaný server** (poskytuje vlastní soubory, tiskárny či výpočetní kapacitu ostatním).

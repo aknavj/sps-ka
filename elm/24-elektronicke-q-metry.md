@@ -136,7 +136,7 @@ flowchart LR
 
 ---
 
-## Doplnění učiva: Další měření na Q-metru a chyby měření
+## Další měření na Q-metru a chyby měření
 
 ### Měření kondenzátorů a odporů na napěťovém Q-metru (rozdílová metoda)
 
@@ -162,9 +162,3 @@ Každá reálná cívka má mezi závity vlastní rozloženou kapacitu $C_0$. Ur
 2. **Nenulový injekční odpor $R_2$:** Sčítá se se ztrátovým odporem cívky $r_s$, čímž snižuje naměřené $Q$ (významné u cívek s malým $r_s$).
 3. **Konečná vstupní impedance voltmetru $V_2$ a ztráty kondenzátoru $C$:** Přidávají paralelní tlumení (zejména při velmi vysokých kmitočtech a velkých $Q$).
 4. **Sériová parazitní indukčnost přívodů** (zejména při $f > 30\,\text{MHz}$).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/24-sken-01.jpg)

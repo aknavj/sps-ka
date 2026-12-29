@@ -1,5 +1,7 @@
 # 8. Podpůrné obvody
 
+> **Téma:** Neprogramovatelné podpůrné obvody (generátor hodin, dekodéry, budiče sběrnic) a programovatelné podpůrné obvody (8255 PIO, 8253/8254 PIT, 8251 USART, 8259 PIC, 8237 DMA) – funkce a zapojení.
+
 **Podpůrné obvody** jsou integrované obvody, které nejsou součástí samotného mikroprocesoru, ale poskytují klíčové funkce potřebné pro jeho činnost (generování hodin, buzení sběrnic, dekódování adres) nebo rozšiřují možnosti mikropočítačového systému o komunikaci se vstupně-výstupními zařízeními, časování, správu přerušení a přímý přístup do paměti (DMA).
 
 Podle možnosti měnit jejich funkci programem je dělíme na **neprogramovatelné** a **programovatelné**.

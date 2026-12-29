@@ -1,5 +1,7 @@
 # 18. Disky pro počítače PC – FD, HD, optické disky, SSD a organizace dat
 
+> **Téma:** Konstrukce, princip záznamu, vlastnosti a připojení disket (FD), pevných disků (HDD), optických médií (CD, DVD, Blu-ray), polovodičových disků (SSD) a organizace dat (oddíly, souborové systémy).
+
 Diskové paměti patří mezi **vnější (sekundární) energeticky nezávislé paměti** počítače. Slouží k dlouhodobému uchovávání operačního systému, programů a uživatelských dat i po vypnutí napájení. Podle fyzikálního principu záznamu je dělíme na **magnetické** (diskety, pevné disky), **optické** (CD, DVD, Blu-ray) a moderní **polovodičové** (SSD).
 
 ---

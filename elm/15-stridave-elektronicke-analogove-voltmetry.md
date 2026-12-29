@@ -143,9 +143,3 @@ $$
 
 - **NF voltmetry:** typicky $R_{\text{vst}} = 1\text{–}10\,\text{M}\Omega$, $C_{\text{vst}} = 15\text{–}40\text{ pF}$.
 - **VF sondy:** typicky $R_{\text{vst}} = 100\text{ k}\Omega\text{–}1\,\text{M}\Omega$, ale minimální kapacita $C_{\text{vst}} = 1\text{–}3\text{ pF}$ (při $f = 100\text{ MHz}$ má už $C_{\text{vst}} = 2\text{ pF}$ reaktanci pouhých $X_C \approx 800\,\Omega$, což jasně ukazuje, proč je minimalizace vstupní kapacity při VF zcela klíčová).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Střídavé elektronické analogové voltmetry](obrazky/15-sken-01.jpg)

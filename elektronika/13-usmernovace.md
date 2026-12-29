@@ -1,5 +1,7 @@
 # 13. Usměrňovače
 
+> **Téma:** Jednofázové a trojfázové neřízené usměrňovače (jednocestný, dvoucestný, Graetzův můstek), řízené tyristorové usměrňovače a kaskádní zdvojovače a násobiče napětí.
+
 **Usměrňovač** je elektrické zařízení, které slouží k přeměně střídavého elektrického proudu (napětí) na proud (napětí) stejnosměrný. Výstupní napětí usměrňovače není dokonale hladké – má **pulzující (zvlněný) průběh**, proto je za usměrňovač nutné zařadit vyhlazovací filtr (obvykle alespoň filtrační kondenzátor) a případně stabilizátor.
 
 ### Rozdělení usměrňovačů

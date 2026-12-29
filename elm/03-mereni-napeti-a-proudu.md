@@ -98,8 +98,6 @@ Pro **násobek zvětšení měřicího rozsahu** $n = \dfrac{U}{U_V}$ ($n > 1$) 
 
 $$R_p = R_V \cdot (n - 1)$$
 
-*(Pozn.: V rukopisu je ve vzorci drobná záměna písmene $R_n$ místo $R_V$.)*
-
 ### Rozšiřování rozsahů pro střídavé veličiny
 
 U střídavých velkých proudů a vysokých napětí se místo bočníků a předřadníků (které by měly velké tepelné ztráty a neoddělovaly by měřidlo galvanicky) používají **měřicí transformátory**:
@@ -137,7 +135,7 @@ U střídavých velkých proudů a vysokých napětí se místo bočníků a př
 
 ---
 
-## Princip digitálního voltmetru (doplnění)
+## Princip digitálního voltmetru
 
 Základem moderních měřidel napětí a proudu je **digitální voltmetr (DVM)** (měření proudu se převádí na měření úbytku napětí na přesném snímacím rezistoru – bočníku $U = R_b \cdot I$).
 
@@ -148,11 +146,3 @@ Základem moderních měřidel napětí a proudu je **digitální voltmetr (DVM)
 
 - U přesných laboratorních multimetrů se nejčastěji používá **A/D převodník s dvojí integrací** (vysoká přesnost a výborné potlačení síťového rušení $50\,\text{Hz}$, protože integrační doba se volí jako násobek periody sítě $20\,\text{ms}$) nebo $\Sigma\text{-}\Delta$ převodník.
 - Pro střídavé veličiny je před A/D převodník zařazen **AC/DC převodník** (nejlépe True RMS).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/03-sken-01.jpg)
-
-![Původní poznámky – strana 2](obrazky/03-sken-02.jpg)

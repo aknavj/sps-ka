@@ -1,5 +1,7 @@
 # 23. Lokální počítačové sítě – hardware
 
+> **Téma:** Pasivní prvky a přenosová média (koaxiální kabel, kroucená dvojlinka, optické vlákno), strukturovaná kabeláž, aktivní síťové prvky (repeater, hub, bridge, switch, router) a topologie LAN.
+
 **Lokální počítačová síť (LAN – *Local Area Network*)** propojuje počítače, servery a síťová zařízení na geograficky omezeném území (kancelář, budova, škola, areál firmy). Její hardwarovou infrastrukturu tvoří **pasivní prvky** (přenosová média, konektory, kabeláž), **aktivní prvky** (zařízení zpracovávající a směrující signál/data) a zvolená **síťová topologie**.
 
 ---

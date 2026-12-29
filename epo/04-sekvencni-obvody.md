@@ -1,5 +1,7 @@
 # 4. Sekvenční obvody
 
+> **Téma:** Analogově-impulzní a logické klopné obvody (RS, RST, D, JK, T, Master-Slave), asynchronní a synchronní čítače, registry a posuvné registry.
+
 **Sekvenční logické obvody** jsou číslicové obvody, jejichž výstupní hodnota není určena pouze okamžitými hodnotami vstupních signálů, ale také **předchozími stavy obvodu** (obsahují paměťové prvky / zpětnou vazbu) a u některých typů rovněž **časem** (časovými konstantami RC).
 
 Podle způsobu řízení přechodů rozlišujeme sekvenční obvody:

@@ -22,7 +22,7 @@ U elektrických spínacích přístrojů se v rámci typových, kusových i revi
 
 - **Zkouška přiloženým střídavým napětím ($50\,\text{Hz}$):**
   - Zkušební napětí, které musí vypínač vydržet bez průrazu **alespoň $1\,\text{min}$**.
-  - Orientační normový vztah pro přístroje NN (v poznámkách uvedeno pro vyšší napětí):
+  - Orientační normový vztah pro zkušební napětí přístrojů NN a VN:
     $$U_{\text{zk}} = 1\,\text{kV} + 2 U_n \qquad (\text{tj. } 2 U_n + 1000\,\text{V},\ \text{min. } 1500\text{--}2000\,\text{V})$$
     *(Pro přístroje VN jsou zkušební napětí ještě vyšší dle tabulek ČSN EN 62271, např. pro $U_n = 22\,\text{kV}$ je jednominutové napětí $50\,\text{kV}$ ef.)*
 - **Rázová zkouška (pro VN, VVN a UVN – simulace úderu blesku a spínacích přepětí):**
@@ -49,7 +49,7 @@ U elektrických spínacích přístrojů se v rámci typových, kusových i revi
 - Ověřuje, že při trvalém provozu nedojde k překročení dovoleného oteplení kontaktů, svorek, izolace a ovládacích cívek.
 - Provádí se až do ustálení teploty (změna $< 1\,\text{K/h}$):
   - u **hlavních proudových drah** se spínač zatěžuje jmenovitým proudem $I_n$ (příp. $1{,}1\,I_n$),
-  - u **ovládacích elektromagnetických cívek** (stykačů, relé) se zkouška provádí při zvýšeném napětí **$U = 110\,\%\,U_n$** (jak uvádějí poznámky).
+  - u **ovládacích elektromagnetických cívek** (stykačů, relé) se zkouška provádí při zvýšeném napětí **$U = 110\,\%\,U_n$**.
 - Teplota se měří **termočlánky** (na kontaktech a svorkách) a **metodou změny odporu** (u cívek).
 
 ### d) Zkratová odolnost
@@ -69,7 +69,7 @@ Schopnost sepnutého přístroje přenést zkratový proud bez poškození:
 
 **Tavná pojistka** je nejjednodušší a velmi spolehlivý jistící přístroj chránící obvod před nadproudy (přetížením a zkratem) přetavením tavného vodiče (drátku nebo pásku z Cu/Ag v křemenném písku) a uhašením oblouku.
 
-- **Přetížení:** proudy zhruba v rozsahu $1{,}2\text{--}5 \cdot I_n$ (v poznámkách orientačně $2 \cdot I_n$) – přetavení nastává v řádu sekund až desítek minut.
+- **Přetížení:** proudy zhruba v rozsahu $1{,}2\text{--}5 \cdot I_n$ (typicky např. $2 \cdot I_n$) – přetavení nastává v řádu sekund až desítek minut.
 - **Zkrat:** proudy $> 5 \cdot I_n$ (desítky až tisíce násobků $I_n$) – přetavení v řádu milisekund (často ještě před dosažením prvního maxima zkratového proudu → **omezovací účinek pojistky**).
 
 ### Vypínací (ampérsekundová) charakteristika pojistky $t = f(I / I_n)$
@@ -174,7 +174,7 @@ Počet bezpečných vypnutí jističe silně klesá s velikostí vypínaného pr
 
 ---
 
-## 4. Proudové chrániče – RCD (doplnění učiva ELM)
+## 4. Proudové chrániče – RCD
 
 **Proudový chránič (RCD – *Residual Current Device*)** chrání osoby před úrazem elektrickým proudem při dotyku živých i neživých částí a objekty před požárem způsobeným zemním svodovým proudem.
 
@@ -204,11 +204,3 @@ Provádějí se speciálním **revizním přístrojem (testerem RCD)** mezi fáz
    - při $1 \times I_{\Delta n}$: musí vypnout nejpozději do **$300\,\text{ms}$** (obvykle vypíná za $15\text{--}40\,\text{ms}$),
    - při $5 \times I_{\Delta n}$: musí vypnout nejpozději do **$40\,\text{ms}$**.
 5. **Kontrola dotykového napětí $U_d$:** Přístroj vyhodnotí, zda při $I_{\Delta n}$ nepřekročí dotykové napětí na neživé části dovolenou mez $U_d \le 50\,\text{V}$ (v mokrých prostorech $\le 25\,\text{V}$).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/30-sken-01.jpg)
-
-![Původní poznámky – strana 2](obrazky/30-sken-02.jpg)

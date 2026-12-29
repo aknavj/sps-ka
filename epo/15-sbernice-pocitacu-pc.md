@@ -1,5 +1,7 @@
 # 15. Sběrnice počítačů PC – typy, architektura a vlastnosti
 
+> **Téma:** Vývoj a architektura rozšiřujících sběrnic osobních počítačů PC (ISA, MCA, EISA, VESA Local Bus, PCI, AGP, PCI Express), propojení přes čipset a přehled externích sběrnic.
+
 **Sběrnice (bus)** je soubor vodičů, konektorů (slotů), řídicích obvodů a komunikačních protokolů, který slouží k přenosu dat, adres a řídicích signálů mezi procesorem, operační pamětí, čipsetem a přídavnými rozšiřujícími kartami či periferiemi.
 
 Rozšiřující sběrnice PC obecně obsahují:

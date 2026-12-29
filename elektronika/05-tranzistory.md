@@ -1,5 +1,7 @@
 # 5. Tranzistory
 
+> **Téma:** Bipolární tranzistory (NPN, PNP) a unipolární tranzistory (JFET, MOSFET) – struktura, princip činnosti, statické charakteristiky, základní parametry a vzájemné srovnání.
+
 > Bipolární tranzistory (NPN a PNP), unipolární tranzistory (JFET a MOSFET) – struktura, princip činnosti, režimy, základní zapojení a srovnání.
 
 **Tranzistor** je aktivní polovodičová součástka se třemi vývody, která slouží k **zesilování** elektrických signálů nebo k jejich **spínání**. Podle fyzikálního principu vedení proudu se tranzistory dělí na dvě hlavní skupiny:

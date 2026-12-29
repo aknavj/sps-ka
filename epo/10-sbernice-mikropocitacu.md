@@ -1,5 +1,7 @@
 # 10. Sběrnice mikropočítačů
 
+> **Téma:** Struktura systémové sběrnice mikropočítače (adresová A-BUS, datová D-BUS a řídicí C-BUS), třístavová logika (Tri-State) a buzení sběrnic, multiplexování adresy/dat a časování sběrnicového cyklu.
+
 **Sběrnice (*Bus*)** je společný soubor elektrických vodičů (a k nim příslušných komunikačních a časovacích pravidel), který zajišťuje **přenos adres, dat a řídicích signálů v binárním kódu** mezi procesorem (CPU), pamětmi a vstupně-výstupními (periferními) obvody.
 
 Celá hlavní sběrnice mikropočítače se nazývá **systémová sběrnice** a skládá se ze tří funkčních částí: **adresové (A-BUS)**, **datové (D-BUS)** a **řídicí (C-BUS)**. Zapojení rozšiřujících systémových sběrnic bývá normalizováno (např. `ISA`, `PCI`, `PCIe`, `VME`, `S-100`). Kromě systémové sběrnice se používá také rychlá **lokální sběrnice** (přímá sběrnice spojující procesor s nejbližší pamětí či grafickým/periferním obvodem), která pracuje na vyšším kmitočtu než obecná systémová sběrnice.

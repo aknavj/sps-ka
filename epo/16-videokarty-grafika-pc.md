@@ -1,5 +1,7 @@
 # 16. Videokarty, grafika počítačů
 
+> **Téma:** Textový a grafický režim, bloková struktura videokarty (GPU, VRAM, RAMDAC), vývoj grafických standardů (MDA, Hercules, CGA, EGA, VGA, SVGA), 3D akcelerátory a obrazové výstupy.
+
 **Videokarta** (grafická karta, grafický adaptér) je zařízení, které zabezpečuje výstup obrazových dat z počítače na obrazovku monitoru (případně projektoru či televizoru). Ovlivňuje, jaký software a rozlišení může uživatel na počítači provozovat a jak rychle se scéna vykresluje a přenáší na obrazovku.
 
 ---

@@ -37,7 +37,7 @@ flowchart LR
     NAP -.-> HZ
 ```
 
-### Stavba a funkce jednotlivých bloků (doplnění)
+### Stavba a funkce jednotlivých bloků
 
 - **Osciloskopická obrazovka (CRT):**
   - *Elektronová tryska:* žhavená katoda (zdroj elektronů), **Wehneltův válec** (řídí jas stopy a přivedením záporného zatemňovacího impulzu z `GČZ` zhasíná paprsek během rychlého zpětného běhu), zaostřovací (Focus) a urychlovací anoda.
@@ -91,7 +91,7 @@ $$
 
 ---
 
-## 5. Doplnění: Osciloskopické sondy a číslicové osciloskopy (DSO)
+## 5. Osciloskopické sondy a číslicové osciloskopy (DSO)
 
 ### Pasivní dělicí sonda $10:1$ a její kompenzace
 
@@ -128,9 +128,3 @@ flowchart LR
   - automatická měření parametrů ($f, T, U_{\text{ef}}, U_{pp}, t_r$), matematické funkce a **spektrální analýza (FFT)**,
   - ukládání snímků, průběhů a ovládání z PC.
 - **Klíčové parametry DSO:** analogová **šířka pásma** $B_{-3\text{ dB}}$ (pro měření obdélníků by měla být alespoň $5\times$ vyšší než kmitočet signálu), **vzorkovací rychlost** (v MS/s až GS/s – viz Nyquistova podmínka), **hloubka záznamové paměti** (počet vzorků) a vertikální rozlišení (obvykle 8–12 bitů).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – Elektronické osciloskopy](obrazky/18-sken-01.jpg)

@@ -1,5 +1,7 @@
 # 7. Jazyk symbolických adres (JSA)
 
+> **Téma:** Struktura a formát programu v jazyku symbolických adres (JSA / Assembly), způsoby adresování, instrukční soubor a speciální registry (SFR) rodiny Intel 8051, příklad programu a výhody/nevýhody JSA.
+
 **Jazyk symbolických adres (JSA)** je nízkoúrovňový programovací jazyk (jazyk 2. generace), který představuje symbolickou (člověku čitelnou) reprezentaci jednotlivých strojových instrukcí, registrů a konstant konkrétního procesoru.
 
 JSA je přímo závislý na architektuře a strojovém kódu daného procesoru – každá rodina procesorů (např. Intel 8051, Atmel AVR, x86, ARM) má svůj vlastní JSA, protože se liší instrukční sadou, registry i způsobem adresování paměti.

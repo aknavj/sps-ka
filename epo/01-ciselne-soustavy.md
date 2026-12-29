@@ -1,5 +1,7 @@
 # 1. Číselné soustavy
 
+> **Téma:** Poziční číselné soustavy (BIN, OCT, DEC, HEX), převody mezi soustavami, binární aritmetika, zobrazení záporných a reálných čísel (doplňkový kód, IEEE 754) a speciální kódy (BCD, Grayův, ASCII).
+
 Existuje mnoho typů číselných soustav, které mají svá pravidla zápisu i specifické využití v různých odvětvích vědy a techniky. Jednotlivé soustavy lze mezi sebou převádět a lze v nich provádět základní aritmetické operace ($+, -, \cdot, /$). V číslicové technice se navíc pro reprezentaci znaménkových, reálných i znakových dat používají speciální kódy (přímý, inverzní, doplňkový, kód s posunutou nulou, BCD, Grayův kód, ASCII a další).
 
 ---

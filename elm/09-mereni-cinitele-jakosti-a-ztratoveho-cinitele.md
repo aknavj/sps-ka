@@ -52,7 +52,7 @@ $$\tan\delta = \frac{1}{Q} = \frac{P_z}{Q_j}$$
                          +----------+----+--------+
 ```
 
-*(Na schématu na skenu je také varianta se slabou kapacitní vazbou přes malý vazební kondenzátor $C_v$ – princip je obdobný, měřicí obvod nesmí být zatlumen zdrojem.)*
+*(Alternativně lze místo nízkoohmového vazebního rezistoru použít slabou kapacitní vazbu přes malý vazební kondenzátor $C_v$ – princip je obdobný, měřicí obvod nesmí být zatlumen zdrojem.)*
 
 1. **Laditelný vf oscilátor (`LO`)** dodává přes **vazební obvod (`VO`)** do sériového rezonančního obvodu přesně definované malé napětí $U_0$ (typicky na velmi malém injekčním rezistoru $R_i \approx 0{,}02\,\Omega$ při udržování konstantního budicího proudu $I_0$, takže $R_i \ll R_x$ nezatlumením neovlivní měřený obvod).
 2. Měřená cívka $L_x$ tvoří s přesným nízkoztrátovým ladicím kondenzátorem $C_N$ sériový rezonanční obvod.
@@ -85,7 +85,7 @@ U_Cr|----------*----+----*-------  (úroveň U_Cr / √2 ≈ 0,707 · U_Cr)
 3. **Dosadíme a vypočteme $Q$:**
    $$Q = \frac{f_r}{f_2 - f_1}$$
 
-### Varianta rozladěním kapacitou *(doplnění)*
+### Varianta rozladěním kapacitou
 
 Při **konstantním kmitočtu $f_r$** lze obvod rozladit změnou kalibrovaného kondenzátoru $C_N$ na hodnoty $C_1$ a $C_2$, při nichž napětí klesne na $U_{Cr}/\sqrt{2}$ (oproti rezonanční hodnotě $C_r$):
 
@@ -95,7 +95,7 @@ $$Q = \frac{2 \cdot C_r}{C_2 - C_1}$$
 
 ## 3. Měření ztrátového činitele $\tan\delta$ (a kapacity $C_x$) na Q-metru
 
-Měřený kondenzátor $C_x$ se připojuje **paralelně** k normálovému ladicímu kondenzátoru $C_N$ v pomocném rezonančním obvodu s kvalitní pomocnou cívkou ($L_0, R_0$, na skenu označeno $L_x, R_x$):
+Měřený kondenzátor $C_x$ se připojuje **paralelně** k normálovému ladicímu kondenzátoru $C_N$ v pomocném rezonančním obvodu s kvalitní pomocnou cívkou ($L_0, R_0$):
 
 ```text
   +-----+       R_0    L_0
@@ -126,11 +126,9 @@ Protože celková kapacita obvodu v rezonanci je v obou případech $C_{N1}$, zm
 
 $$\tan\delta = \frac{Q_1 - Q_2}{Q_1 \cdot Q_2} \cdot \frac{C_{N1}}{C_{N1} - C_{N2}}$$
 
-*(Pozn.: V rukopisu dole na skenu je mezi oběma zlomky drobný přepis znaménka `=` místo násobení `·`; správný vztah je součin obou zlomků, jak plyne z odvození výše.)*
-
 ---
 
-## 4. Další metody a korekce *(doplnění)*
+## 4. Další metody a korekce
 
 ### Můstkové metody měření $\tan\delta$ a $Q$
 
@@ -150,9 +148,3 @@ $$Q_{\text{skut}} = Q_{\text{měř}} \cdot \left(1 + \frac{C_0}{C_N}\right)$$
 ### Digitální LCR metry
 
 Moderní digitální LCR metry určují současně reálnou a imaginární složku impedance ($Z = R + jX$) a přímo zobrazují $Q = \dfrac{|X|}{R}$ nebo $\tan\delta = D = \dfrac{R}{|X|}$ (ztrátový činitel se na zahraničních přístrojích značí písmenem **$D$** – *Dissipation Factor*).
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/09-sken-01.jpg)

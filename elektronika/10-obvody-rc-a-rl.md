@@ -1,5 +1,7 @@
 # 10. Obvody RC a RL
 
+> **Téma:** Sériové a paralelní obvody RC a RL ve střídavém obvodu, fázorové diagramy, časová konstanta a přechodové děje, integrační a derivační články a jejich frekvenční charakteristiky.
+
 > Sériový a paralelní obvod RC a RL, časová konstanta a přechodové děje, integrační a derivační článek, mezní kmitočet a frekvenční charakteristiky.
 
 Obvody **RC** (rezistor + kondenzátor) a **RL** (rezistor + cívka) jsou základní lineární kmitočtově závislé obvody 1. řádu. Využívají se jako jednoduché frekvenční filtry, fázovací, integrační a derivační články nebo časovací obvody.

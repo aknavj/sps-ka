@@ -1,5 +1,7 @@
 # 6. Polovodičové spínací součástky
 
+> **Téma:** Konstrukce, voltampérové charakteristiky a princip činnosti diaku, tyristoru (SCR) a triaku, fázové řízení výkonu a moderní výkonové spínací součástky (IGBT, GTO).
+
 > Diak, tyristor, triak, GTO tyristor a IGBT – struktura, voltampérové charakteristiky, podmínky sepnutí a vypnutí a fázové řízení výkonu.
 
 Polovodičové spínací součástky (především prvky tyristorové skupiny) jsou vícevrstvé polovodičové prvky schopné skokově přecházet mezi nevodivým (blokovacím) a vodivým (propustným) stavem. Slouží především ve výkonové elektronice k bezkontaktnímu spínání, usměrňování a regulaci elektrického výkonu.

@@ -1,5 +1,7 @@
 # 28. Rozhlasový přijímač
 
+> **Téma:** Přijímač s přímým zesílením a superheterodynový přijímač (blokové schéma, mezifrekvence, zrcadlový kmitočet), rozhlasová pásma, parametry přijímačů, RDS a digitální rozhlas (DAB).
+
 **Rozhlasový přijímač** je elektronické zařízení, které ze směsi elektromagnetických vln zachycených anténou vybere signál požadované vysílací stanice, zesílí jej, demoduluje z něj původní nízkofrekvenční (zvukový) signál a po výkonovém zesílení jej přivede do reproduktoru nebo sluchátek.
 
 ---

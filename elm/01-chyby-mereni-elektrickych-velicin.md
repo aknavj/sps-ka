@@ -53,10 +53,10 @@ $$\delta_R = \frac{\Delta_x}{X_R} \cdot 100\,\%$$
 
 $$\delta_{\text{TP}} = \text{TP} = \frac{|\Delta_{\max}|}{X_R} \cdot 100\,\%$$
 
-- $|\Delta_{\max}|$ (v poznámkách $|\Delta_m|$) – maximální možná absolutní chyba přístroje na daném rozsahu,
+- $|\Delta_{\max}|$ (též $|\Delta_m|$) – maximální možná absolutní chyba přístroje na daném rozsahu,
 - $X_R$ – měřicí rozsah (nejvyšší hodnota stupnice měřicího přístroje).
 
-Normalizovaná řada **tříd přesnosti** (podle ČSN EN 60051 / poznámek):
+Normalizovaná řada **tříd přesnosti** (podle ČSN EN 60051):
 
 $$\text{TP: } \quad 0{,}05 \text{ – } 0{,}1 \text{ – } 0{,}2 \text{ – } 0{,}5 \text{ – } 1 \text{ – } 1{,}5 \text{ – } (2) \text{ – } 2{,}5 \text{ – } 5$$
 
@@ -105,8 +105,6 @@ Přesnost analogového (i jiného) přístroje lze zpřesnit jeho **cejchování
     |                \  /
     |                  *
 ```
-
-*(Graf na původním skenu znázorňuje lomenou korekční křivku v souřadnicích oprava/chyba na svislé ose proti dílkům stupnice na vodorovné ose.)*
 
 Při kalibraci musí všechny body korekční křivky ležet uvnitř pásma tolerance $\pm |\Delta_{\max}|$ daného třídou přesnosti přístroje.
 
@@ -169,9 +167,3 @@ Při $n$-krát opakovaném měření téže veličiny ($x_1, x_2, \dots, x_n$) z
 Výsledek měření se pak zapisuje ve tvaru:
 
 $$X = \bar{x} \pm U \quad [\text{jednotka}] \quad (k = 2)$$
-
----
-
-## Původní poznámky a schémata
-
-![Původní poznámky – strana 1](obrazky/01-sken-01.jpg)

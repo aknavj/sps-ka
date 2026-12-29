@@ -1,5 +1,7 @@
 # 17. Zesilovače
 
+> **Téma:** Rozdělení elektronických zesilovačů, jejich základní parametry (zesílení, vstupní a výstupní impedance, kmitočtová charakteristika, výkon, účinnost), druhy zkreslení a odstup signálu od šumu (SNR).
+
 **Zesilovač** je elektronické zařízení, které zesiluje slabý vstupní elektrický signál (např. z mikrofonu, antény nebo snímače) na větší výkonovou, napěťovou nebo proudovou úroveň potřebnou pro další zpracování nebo pro buzení koncového měniče (např. reproduktoru). Zesílení signálu je umožněno tím, že aktivní prvek (tranzistor, elektronka, operační zesilovač) řídí slabým vstupním signálem odběr energie z pomocného **stejnosměrného napájecího zdroje**.
 
 Zesilovací stupeň má dvě vstupní svorky a dvě výstupní svorky – chová se tedy jako aktivní **čtyřpól (dvojbran)**.

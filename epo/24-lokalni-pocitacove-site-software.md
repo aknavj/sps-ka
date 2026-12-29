@@ -1,5 +1,7 @@
 # 24. Lokální počítačové sítě – software
 
+> **Téma:** Architektury síťových služeb, síťové operační systémy (Novell NetWare, Windows Server, Linux/Unix), modely ISO/OSI a TCP/IP, síťové protokoly a správa uživatelů a přístupových práv.
+
 Aby mohly počítače propojené síťovým hardwarem vzájemně komunikovat, sdílet data, tiskárny a síťové služby, je nezbytné **síťové programové vybavení** – tedy síťové operační systémy (NOS), komunikační protokoly, adresářové služby a bezpečnostní software.
 
 ---

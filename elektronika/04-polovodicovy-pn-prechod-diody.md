@@ -1,5 +1,7 @@
 # 4. Polovodičový PN přechod, diody
 
+> **Téma:** Fyzika a princip PN přechodu, polarizace v propustném a závěrném směru, voltampérová charakteristika diody, dioda ve střídavém obvodu a přehled druhů diod (usměrňovací, Zenerova, Schottkyho, varikap, tunelová aj.).
+
 > Fyzika PN přechodu, přímý a závěrný směr, voltampérová charakteristika, druhy a vlastnosti diod.
 
 ## Fyzika a princip PN přechodu
